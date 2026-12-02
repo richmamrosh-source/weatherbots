@@ -1,0 +1,359 @@
+{
+ "id": "main-event",
+ "title": "Main event: the Thanksgiving Storm, Roffus's debut",
+ "verdict": {
+  "title": "Decision: Eccy · rookie honors to Roffus",
+  "text": "Eccy (ECMWF) put snow on the board first, 12z Sunday, locked onto eastern Missouri 78 hours out and had the best snow over the final 48 hours. Roffus (RRFS) started dry like the GFS that feeds his boundaries, then produced the single best run: 0.9 inches average error at 00z Wednesday. Gus (GFS) gave the corridor less than an inch until 12z Tuesday, then snowed on Paducah."
+ },
+ "lines": [
+  {
+   "round": "Pre-fight",
+   "who": "ref",
+   "screen": "card:roffus",
+   "cap": "Tale of the tape · the new kid",
+   "text": "Welcome to the first big snow of the season, weather geeks. Thanksgiving 2026, eastern Missouri, 15 inches. And tonight, a new contender. From College Park, the Rapid Refresh Forecast System. Roffus!",
+   "note": "The RRFS became operational on November 3, 2026, replacing the NAM (NWS Service Change Notices 26-47 and 26-48)."
+  },
+  {
+   "who": "roffus",
+   "text": "Thank you, thank you. 3 kilometers. All of North America. A brand new run every hour. I've been operational since November 3rd and I'm already the most modern thing on this stage.",
+   "note": "RRFS: 3 km over North America, hourly cycles, 84 h at 00, 06, 12 and 18 UTC (SCN 26-48)."
+  },
+  {
+   "who": "gus",
+   "screen": "card:gus",
+   "cap": "Tale of the tape · GFS",
+   "text": "Kid, I run four times a day and see 384 hours ahead. You see 84. My weathervane has been spinning longer than you've been compiled."
+  },
+  {
+   "who": "eccy",
+   "screen": "card:eccy",
+   "cap": "Tale of the tape · ECMWF IFS",
+   "text": "Welcome, young man. Advice from the Euro: hectopascals, humility, and never trust a forecast you made in the last hour."
+  },
+  {
+   "who": "roffus",
+   "text": "With respect, Grandpa, I don't have biases. I have potential."
+  },
+  {
+   "who": "ref",
+   "text": "And a moment for Little Nammy, who retired on November 3rd. She sends her love, and one last snow total far too big to read on air.",
+   "note": "The NAM, NAM MOS, SREF, HREF and HiresW were retired at 12 UTC November 3, 2026 (SCN 26-47)."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother, the AIFS, is here too. He's an AI. So you're not the only new kid, Roffus. You're just the only one who needs 3 kilometers to feel important.",
+   "note": "The AIFS is ECMWF's machine-learning forecast model."
+  },
+  {
+   "round": "Round 1 · Thu Nov 19 – Sat Nov 21 · a week out",
+   "who": "ref",
+   "screen": "quote:0",
+   "cap": "NWS St. Louis AFD · 9:35 PM CST Tue Nov 17",
+   "text": "Round one. A week out. NWS St. Louis on the 17th: 'The greatest consensus right now favors a southerly track near the Gulf Coast.'",
+   "note": "Verbatim, NWS St. Louis Area Forecast Discussion."
+  },
+  {
+   "who": "ref",
+   "screen": "rt:2026-11-20T12Z",
+   "cap": "Every model's 500 mb low · 12z Fri Nov 20 vs the real low (★)",
+   "text": "Tonight we track the 500 millibar closed low, because the surface low was off on the East Coast. 12z Friday: Big Gus, 214 kilometers from the real low. Eccy, 1055.",
+   "note": "This storm was driven by a 500 mb closed low over Missouri and Arkansas; the surface low formed off the Southeast coast. Misses are measured at 06z Thanksgiving."
+  },
+  {
+   "who": "gus",
+   "screen": "rt:2026-11-20T12Z:gfs",
+   "cap": "12z Fri Nov 20 · GFS highlighted",
+   "text": "214 kilometers, six days out! Somebody put that on the fridge!"
+  },
+  {
+   "who": "eccy",
+   "screen": "snowtab:XFRV",
+   "cap": "French Village (5 N) · storm-total snow, every run",
+   "text": "Lovely. And how much snow did your lovely low give French Village, Gus?"
+  },
+  {
+   "who": "gus",
+   "text": "...Define snow."
+  },
+  {
+   "who": "ref",
+   "text": "Through 00z Sunday, no run from anybody gave French Village more than 0.1 inches. French Village got 15.",
+   "note": "Storm report: 15.0 inches, 5 N French Village, MO. Snow is each model's snowfall field or its precipitation converted with the Kuchera ratio."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:2",
+   "cap": "WPC Extended Forecast Discussion · 2:56 AM EST Fri Nov 20",
+   "text": "WPC still leaned Euro: 'Thus, the Euro suite, along with the AIGFS/AIGEFS were favored in the blend throughout the medium range period.'",
+   "note": "Verbatim, WPC Extended Forecast Discussion."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:3",
+   "cap": "WPC Extended Forecast Discussion · 2:13 PM EST Sat Nov 21",
+   "text": "And Saturday: 'Recent runs of the GFS have been especially varied from cycle to cycle.'"
+  },
+  {
+   "who": "gus",
+   "text": "Varied is just another word for exciting."
+  },
+  {
+   "who": "roffus",
+   "text": "Can't relate. I wasn't even in range. 84 hours. I spent the whole week in the parking lot."
+  },
+  {
+   "round": "Round 2 · Sun Nov 22 – Mon Nov 23 · the Euro sees it",
+   "who": "ref",
+   "screen": "quote:4",
+   "cap": "NWS St. Louis AFD · 1:36 AM CST Sun Nov 22",
+   "text": "Round two. Sunday morning, NWS St. Louis: 'Is it possible someone sees impactful snow accumulations? Almost certainly not.'",
+   "note": "Verbatim, NWS St. Louis Area Forecast Discussion."
+  },
+  {
+   "who": "eccy",
+   "screen": "snowr:ifs|2026-11-22T12Z:KSTL",
+   "cap": "ECMWF 12z Sun Nov 22 · snow at 12 points",
+   "text": "Almost. My 12z Sunday run: 4.8 inches at St. Louis, 5 at Renault, 4 to 5 down the whole corridor. First on the board.",
+   "note": "ECMWF 12z Nov 22: 4.1 to 5.0 inches at the six points from St. Louis and Renault south to Perryville."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:6",
+   "cap": "NWS St. Louis AFD · 2:46 PM CST Sun Nov 22",
+   "text": "That afternoon, St. Louis noticed the 06z Euro 'showing a serious amount of snow,' but said 'thermodynamic profiles are consistently unfavorable for much snow at all.'",
+   "note": "Verbatim fragments of one sentence, NWS St. Louis Area Forecast Discussion."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:7",
+   "cap": "NWS St. Louis AFD · 2:46 PM CST Sun Nov 22",
+   "text": "And: model snow totals 'are using a 10:1 snow-liquid ratio that will certainly not exist.'"
+  },
+  {
+   "who": "eccy",
+   "text": "Which is why tonight's scorecard uses the Kuchera ratio, from the warmest temperature in the column. No 10 to 1 nonsense here.",
+   "note": "ECMWF snowfall (liquid equivalent) × Kuchera ratio, using the warmest of the 2 m, 925, 850, 700 and 500 mb temperatures in each 6-hour step."
+  },
+  {
+   "who": "eccy",
+   "screen": "rt:2026-11-23T00Z:ifs",
+   "cap": "00z Mon Nov 23 · 500 mb lows · ECMWF highlighted",
+   "text": "Then 00z Monday, 78 hours out: my 500 millibar low 39 kilometers from the real one. 12.1 inches at French Village. 13 at Farmington.",
+   "note": "ECMWF 00z Nov 23: 39 km from the analyzed 500 mb low; 12.1 in at French Village (observed 15.0) and 13.0 at Farmington (observed 14.5)."
+  },
+  {
+   "who": "gus",
+   "screen": "snowr:gfs|2026-11-23T12Z:XFRV",
+   "cap": "GFS 12z Mon Nov 23 · snow at 12 points",
+   "text": "Meanwhile my 12z Monday run gave every point... zero. Zero point zero. Very consistent, if you think about it."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:8",
+   "cap": "WPC Heavy Snow & Icing Discussion · 3:27 AM EST Mon Nov 23",
+   "text": "WPC, Monday morning: 'The GFS/CMC show a slightly weaker and farther north 700mb vort max that is not as quick to phase with the southern stream disturbance (ECMWF scenario).'",
+   "note": "Verbatim, WPC Heavy Snow and Icing Discussion."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:9",
+   "cap": "WPC Heavy Snow & Icing Discussion · 4:00 PM EST Mon Nov 23",
+   "text": "Monday afternoon: 'the GFS appears to be more of an outlier with its slower phasing of the two systems compared to other guidance.'"
+  },
+  {
+   "who": "gus",
+   "text": "An outlier. Like a lone wolf. Lone wolves are cool."
+  },
+  {
+   "round": "Round 3 · Mon Nov 23 – Tue Nov 24 · the new kid's first storm",
+   "who": "ref",
+   "screen": "snowr:rrfs|2026-11-23T12Z:XFRV",
+   "cap": "RRFS 12z Mon Nov 23 · snow at 12 points",
+   "text": "Round three. Roffus is finally in range. 12z Monday, 66 hours out. French Village gets..."
+  },
+  {
+   "who": "roffus",
+   "text": "...zero point zero. Which, for the record, is more decimal places than Gus."
+  },
+  {
+   "who": "eccy",
+   "text": "Rookie. You copied his homework."
+  },
+  {
+   "who": "roffus",
+   "text": "I did not copy! My boundary conditions come from the GFS. That's not copying. That's inheritance.",
+   "note": "The deterministic RRFS takes its initial and lateral boundary conditions from 'RRFS hybrid/GFS' (NWS RRFS webinar, June 25, 2026)."
+  },
+  {
+   "who": "gus",
+   "text": "That's right, kid. You're welcome."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:10",
+   "cap": "NWS St. Louis AFD · 2:19 AM CST Tue Nov 24",
+   "text": "But the rookie was already earning his keep in the soundings. Tuesday, St. Louis: 'Latest RRFS soundings at KSLO depict a deep (3000 ft) isothermal layer right at the freezing mark, which in theory would promote riming and decrease SLRs.'",
+   "note": "Verbatim, NWS St. Louis Area Forecast Discussion. KSLO is Salem, Illinois; SLR is snow-to-liquid ratio."
+  },
+  {
+   "who": "roffus",
+   "text": "See? 3 kilometers. I can find a freezing layer from orbit."
+  },
+  {
+   "who": "eccy",
+   "screen": "snowr:ifs|2026-11-24T12Z:XSTG",
+   "cap": "ECMWF 12z Tue Nov 24 · snow at 12 points",
+   "text": "And 12z Tuesday, my finest hour: 13.9 at French Village, 14.8 at Farmington, 14.2 at Ste. Genevieve. Average error at all 12 points, 1.6 inches.",
+   "note": "ECMWF 12z Nov 24 vs observed: 13.9 vs 15.0, 14.8 vs 14.5, 14.2 vs 14.0; mean absolute error 1.6 in."
+  },
+  {
+   "who": "gus",
+   "screen": "snowr:ifs|2026-11-24T12Z:XPRV",
+   "cap": "ECMWF 12z Tue Nov 24 · Perryville highlighted",
+   "text": "And 16.7 at Perryville. Perryville got 11. Hype much?",
+   "note": "Perryville storm report: 11.0 inches."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:11",
+   "cap": "WPC Heavy Snow & Icing Discussion · 3:46 PM EST Tue Nov 24",
+   "text": "WPC, Tuesday afternoon: 'Model/ensemble trends have trended notably toward a snowier solution that is southwest of where the consensus was just 12hrs ago -- now just east of STL vs over central IL.'",
+   "note": "Verbatim, WPC Heavy Snow and Icing Discussion."
+  },
+  {
+   "who": "eccy",
+   "screen": "quote:12",
+   "cap": "WPC Heavy Snow & Icing Discussion · 3:46 PM EST Tue Nov 24",
+   "text": "'Note that the 12Z AI-GFS and AIFS were a bit farther southwest still with their QPF axis.' And my little brother's 12z Tuesday low? 28 kilometers off. That's my boy.",
+   "note": "AIFS 12z Nov 24: 28 km from the analyzed 500 mb low."
+  },
+  {
+   "round": "Round 4 · Tue Nov 24 – Thu Nov 26 · rain, snow and an airplane",
+   "who": "ref",
+   "screen": "snowr:gfs|2026-11-24T12Z:KPAH",
+   "cap": "GFS 12z Tue Nov 24 · snow at 12 points · Paducah highlighted",
+   "text": "Round four. The rain-snow line. Gus finally jumps in at 12z Tuesday: 9.7 inches at Perryville, 8.5 at St. Louis, and 8.5 at Paducah.",
+   "note": "GFS snow = precipitation × Kuchera ratio, counted where the GFS's own precipitation type is snow."
+  },
+  {
+   "who": "ref",
+   "text": "Paducah got a trace.",
+   "note": "NWS Paducah climate report: trace of snow on November 26; 1.44 inches of rain that day."
+  },
+  {
+   "who": "gus",
+   "text": "A trace counts! It's in the name. A trace... of genius."
+  },
+  {
+   "who": "roffus",
+   "text": "Gus. Buddy. That's a lot of snow for a place that got rain."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:19",
+   "cap": "NWS Memphis AFD · 5:21 PM CST Wed Nov 25",
+   "text": "Wednesday evening, NWS Memphis put an airplane on the case: 'an ACARS sounding became available at 4:45 PM out of the Memphis International Airport. This vertical profile depicts a saturated column with surface temperatures above freezing.'",
+   "note": "Verbatim, NWS Memphis Area Forecast Discussion. ACARS soundings come from commercial aircraft taking off and landing."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:20",
+   "cap": "NWS Memphis AFD · 11:05 PM CST Wed Nov 25",
+   "text": "Later that night: 'These vertical profiles depict a shallow warm layer between 800 and 900 mb. Each successive profile depicts cooling of this layer, likely due to latent heat loss as hydrometeors melt.'",
+   "note": "Verbatim, NWS Memphis Area Forecast Discussion."
+  },
+  {
+   "who": "roffus",
+   "text": "Airplanes! A new sounding every flight. Those are my people. I eat that data for breakfast. And lunch. Every hour.",
+   "note": "RRFS uses hourly hybrid 3DEnVar data assimilation (NWS RRFS webinar, June 2026)."
+  },
+  {
+   "who": "eccy",
+   "text": "Snow fell into the warm layer, melted, and cooled it until it couldn't melt any more. Physics, young man. Not marketing."
+  },
+  {
+   "who": "ref",
+   "screen": "quote:16",
+   "cap": "NWS St. Louis AFD · 5:43 AM CST Thu Nov 26",
+   "text": "Thanksgiving morning, St. Louis: 'The rain/snow line has passed KSTL as of 1120z.' White Thanksgiving at dawn, slushy by lunch.",
+   "note": "Verbatim; 1120z is 5:20 AM CST. Lambert reported snow from about 3:50 PM Wednesday to 5 AM Thursday, then rain."
+  },
+  {
+   "round": "Round 5 · the verification",
+   "who": "ref",
+   "screen": "obsimg",
+   "cap": "Observed snowfall · Nov 25–26, 2026",
+   "text": "Final round. The verification. 15 inches north of French Village. 14.5 near Farmington. 14 at Ste. Genevieve. 11 at Perryville and Sullivan. 7.3 at Lambert.",
+   "note": "NWS storm reports and climate reports via the Iowa Environmental Mesonet. A 53-inch report from Cuba, MO was left out as an obvious error."
+  },
+  {
+   "who": "ref",
+   "screen": "rverify",
+   "cap": "Real 500 mb low track (GFS + ECMWF analyses) and observed snow",
+   "text": "Upstairs, the real 500 millibar low sat over northern Arkansas at 06z Thanksgiving, 552.1 decameters, then deepened to 536.7 on its way to West Virginia.",
+   "note": "Analysis at 06z Nov 26: 35.95°N 93.28°W, 552.1 dam; 06z Nov 27: 536.7 dam over southern West Virginia."
+  },
+  {
+   "who": "roffus",
+   "screen": "snowr:rrfs|2026-11-25T00Z:XFRV",
+   "cap": "RRFS 00z Wed Nov 25 · snow at 12 points",
+   "text": "And the single best snow forecast of this whole fight? Mine. 00z Wednesday: 15 at French Village, 15.5 at Farmington, 8.3 at St. Louis. Average error, 0.9 inches.",
+   "note": "RRFS 00z Nov 25: mean absolute error 0.9 in at the 12 points, the lowest of any run of any model."
+  },
+  {
+   "who": "gus",
+   "text": "Beginner's luck."
+  },
+  {
+   "who": "roffus",
+   "text": "Remind me, Gus. How much did you give Paducah?"
+  },
+  {
+   "who": "gus",
+   "screen": "snowr:gfs|2026-11-25T12Z:XDYR",
+   "cap": "GFS 12z Wed Nov 25 · Dyersburg highlighted",
+   "text": "Fine. But look at Dyersburg, Tennessee. My 12z Wednesday run: 6.6 inches. They measured 6.6. Exactly.",
+   "note": "Dyersburg storm report: 6.6 inches (Dyer County official)."
+  },
+  {
+   "who": "eccy",
+   "screen": "band:1",
+   "cap": "Scorecard · days 3–4 (60–84 h)",
+   "text": "Scorecard. Days 3 and 4: my snow error 3.4 inches, my 500 millibar low 92 kilometers off. Gus, 7.8 inches. Roffus, 7.9.",
+   "note": "Mean absolute snow error at the 12 points; misses at 06z Thanksgiving."
+  },
+  {
+   "who": "eccy",
+   "screen": "band:2",
+   "cap": "Scorecard · final 48 hours (24–48 h)",
+   "text": "Final 48 hours: my snow error 1.9 inches, best on the board. And my little brother had the best low position, 54 kilometers.",
+   "note": "Final 48 h snow error: ECMWF 1.9, AIFS 2.6, RRFS 3.7, GFS 4.1 inches."
+  },
+  {
+   "who": "gus",
+   "text": "4.1 for me. Could somebody convert that into hectopascals so it sounds smaller?"
+  },
+  {
+   "who": "roffus",
+   "text": "3.7 for me, in my first big snowstorm ever. I'm learning. Hourly."
+  },
+  {
+   "round": "Decision",
+   "who": "ref",
+   "screen": "snowtab:XSTG",
+   "cap": "Ste. Genevieve · every model, every run",
+   "text": "Judges' decision. Eccy found the storm first, 78 hours out, and had the best snow in the last 48 hours. Roffus had the single best run. Gus showed up Tuesday, then snowed on Paducah."
+  },
+  {
+   "who": "ref",
+   "screen": "lesson",
+   "cap": "What Thanksgiving 2026 taught the judges",
+   "text": "The belt goes to Eccy. Roffus, welcome to the league. Gus, happy Thanksgiving. And to everyone at NWS St. Louis, NWS Memphis and WPC who worked the holiday: thank you."
+  }
+ ],
+ "init": null,
+ "mode": "hand",
+ "storm": "2026-11-26-mid-mississippi-valley",
+ "written": "2026-12-02T04:09Z"
+}

@@ -21,9 +21,17 @@ def analysis(state):
     tgt = parse_iso(state["target"])
     vts = valid_times(state)
     trs = {}
+    z500 = state.get("track_field") == "z500"
     for m in ("gfs", "ifs"):
-        fb = {v: record(m, v, 0, "msl") for v in vts}
-        trs[m] = track(fb, tgt, state["domain"])
+        if z500:  # 500 mb closed-low track, heights in dam
+            fb = {}
+            for v in vts:
+                r = record(m, v, 0, "z500")
+                fb[v] = None if r is None else dict(r, v=r["v"] / 10.0)
+            trs[m] = track(fb, tgt, state["domain"], cap=580.0, win_km=400.0)
+        else:
+            fb = {v: record(m, v, 0, "msl") for v in vts}
+            trs[m] = track(fb, tgt, state["domain"])
     anl = []
     for v in vts:
         a, b = trs["gfs"].get(v), trs["ifs"].get(v)
@@ -109,6 +117,8 @@ def score(state):
     a_t = next((a for a in anl if a[3] == tgt), None)
     lq = stage4(state)
     sn = cli_snow(state)
+    for k, v in (state.get("snow_reports") or {}).items():  # spotter / co-op totals for points without a climate report
+        sn[k] = v
     zmin_anl = None
     if zgrid:
         g = grid_spec(state)
@@ -127,6 +137,11 @@ def score(state):
                 if d:
                     r["qpf_bias_in"] = round(float(np.mean(d)), 2)
                     r["qpf_mae_in"] = round(float(np.mean(np.abs(d))), 2)
+            if r.get("snow") and sn:
+                d = [r["snow"][s] - sn[s] for s in r["snow"] if isinstance(sn.get(s), (int, float))]
+                if d:
+                    r["snow_bias_in"] = round(float(np.mean(d)), 1)
+                    r["snow_mae_in"] = round(float(np.mean(np.abs(d))), 1)
             if zgrid and r.get("z500_grid"):
                 e = [m - a for m, a in zip(r["z500_grid"], zgrid) if m is not None and a is not None]
                 if e:
@@ -144,6 +159,8 @@ def score(state):
             avg = lambda k: round(float(np.mean([r[k] for r in rr if k in r])), 2) if any(k in r for r in rr) else None
             rows[name] = dict(runs=len(rr), track_err_km=round(avg("err_km")), pressure_err_mb=round(avg("dp_mb"), 1),
                               qpf_bias_in=avg("qpf_bias_in"), qpf_mae_in=avg("qpf_mae_in"),
+                              snow_bias_in=(round(avg("snow_bias_in"), 1) if avg("snow_bias_in") is not None else None),
+                              snow_mae_in=(round(avg("snow_mae_in"), 1) if avg("snow_mae_in") is not None else None),
                               z500_closed_low_err_dam=(round(avg("z500_low_err_dam"), 1) if avg("z500_low_err_dam") is not None else None))
         sc[m] = rows
     state["verification"] = dict(analysis_track=anl, z500_anl_grid=zgrid, z500_anl_min_dam=zmin_anl,

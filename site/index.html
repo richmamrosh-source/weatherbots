@@ -18,6 +18,7 @@
   --gus:#3f7be0;  --gus-2:#d8382f;  --gus-3:#ffffff;
   --eccy:#1f3a9c; --eccy-2:#f2c230;
   --nammy:#f0812c; --nammy-2:#ffd9a6;
+  --roffus:#19b3a6; --roffus-2:#c8fff6;
   --ref:#d9dce8;
   --display:'Bangers','Impact','Arial Narrow',sans-serif;
   --body:'Nunito','Segoe UI',system-ui,sans-serif;
@@ -58,7 +59,7 @@ button,select,input{font:inherit}
 .caption .line{font-size:1.15rem;line-height:1.4;font-weight:700;min-width:0}
 .caption .tail{position:absolute;bottom:-14px;left:var(--tail,50%);width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:16px solid var(--text);transform:translateX(-50%);transition:left .35s ease}
 .caption .meta{grid-column:1/-1;font-family:var(--mono);font-size:.74rem;color:#5f5b6b;letter-spacing:.06em;text-transform:uppercase}
-.chip.gus{background:var(--gus)} .chip.eccy{background:var(--eccy)} .chip.nammy{background:var(--nammy)} .chip.ref{background:#3a3f55}
+.chip.gus{background:var(--gus)} .chip.eccy{background:var(--eccy)} .chip.nammy{background:var(--nammy)} .chip.roffus{background:#12877d} .chip.ref{background:#3a3f55}
 @media(max-width:520px){.caption{grid-template-columns:1fr}.caption .line{font-size:1.02rem}}
 
 /* Stage */
@@ -139,6 +140,7 @@ details.voices summary{cursor:pointer;font-weight:700;color:var(--text)}
 .tl.gus{border-color:var(--gus)} .tl.gus .who{color:#8fb4ff}
 .tl.eccy{border-color:var(--eccy-2)} .tl.eccy .who{color:var(--eccy-2)}
 .tl.nammy{border-color:var(--nammy)} .tl.nammy .who{color:var(--nammy)}
+.tl.roffus{border-color:var(--roffus)} .tl.roffus .who{color:#5fe0d4}
 .tl.ref{border-color:var(--ref)} .tl.ref .who{color:var(--ref)}
 .tl.now{background:var(--ink-2)}
 .tl .note{grid-column:2;font-size:.84rem;color:var(--muted);border-top:1px dashed var(--ink-3);padding-top:4px;margin-top:2px}
@@ -158,7 +160,9 @@ details.voices summary{cursor:pointer;font-weight:700;color:var(--text)}
 .card ul{margin:0;padding-left:18px;font-size:.88rem;display:grid;gap:2px}
 .card .quirk{font-size:.86rem;color:var(--muted);border-top:1px dashed var(--ink-3);padding-top:8px}
 .card .quirk b{color:var(--c)}
-.card.gus{--c:#8fb4ff}.card.eccy{--c:var(--eccy-2)}.card.nammy{--c:var(--nammy)}
+.card.gus{--c:#8fb4ff}.card.eccy{--c:var(--eccy-2)}.card.nammy{--c:var(--nammy)}.card.roffus{--c:#5fe0d4}
+.roffus-cast #bot-nammy,.nammy-cast #bot-roffus{display:none}
+.card .retired{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:#3a3f55;color:var(--text);padding:1px 6px;border-radius:4px}
 footer{color:var(--muted);font-size:.82rem;border-top:1px solid var(--ink-3);padding-top:12px}
 footer a{color:var(--spot)}
 </style>
@@ -191,7 +195,7 @@ footer a{color:var(--spot)}
     <span class="tail" id="capTail" style="--tail:50%"></span>
   </div>
 
-  <div class="stage podiums" id="stage">
+  <div class="stage podiums nammy-cast" id="stage">
     <svg viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" aria-label="Three cartoon weather-model robots in front of a big screen">
       <defs>
         <radialGradient id="spotG" cx="50%" cy="0%" r="75%"><stop offset="0" stop-color="#ffd23f" stop-opacity=".25"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
@@ -242,7 +246,7 @@ footer a{color:var(--spot)}
           <g stroke="#9aa0b8" stroke-width="3" fill="#2b2f45"><line x1="190" y1="302" x2="178" y2="268"/><circle cx="176" cy="262" r="7"/><line x1="510" y1="302" x2="498" y2="268"/><circle cx="496" cy="262" r="7"/><line x1="830" y1="302" x2="818" y2="268"/><circle cx="816" cy="262" r="7"/></g>
           <!-- nameplates -->
           <g font-family="Bangers, Impact, sans-serif" font-size="22" fill="#ffd23f" text-anchor="middle" letter-spacing="1">
-            <rect x="130" y="340" width="100" height="30" rx="4" fill="#0d1226"/><text x="180" y="362">NAMMY</text>
+            <rect x="130" y="340" width="100" height="30" rx="4" fill="#0d1226"/><text x="180" y="362" id="plateLeft">NAMMY</text>
             <rect x="450" y="340" width="100" height="30" rx="4" fill="#0d1226"/><text x="500" y="362">BIG GUS</text>
             <rect x="770" y="340" width="100" height="30" rx="4" fill="#0d1226"/><text x="820" y="362">ECCY</text>
           </g>
@@ -310,6 +314,38 @@ footer a{color:var(--spot)}
           <path d="M30 22 q10 -14 20 -4 q6 -12 16 -2 q8 -10 18 2 q6 -6 12 4 h-66 z" fill="#ffffff"/>
           <!-- 2017 sticker -->
           <g transform="translate(90 120) rotate(-15)"><rect x="-16" y="-8" width="32" height="14" rx="3" fill="#ffd23f"/><text x="0" y="3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700" fill="#1a1300">v2017</text></g>
+        </g>
+      </g>
+
+
+      <!-- ROFFUS (RRFS) left slot, shown instead of Nammy for storms after Nov 3, 2026 -->
+      <g transform="translate(120 252)">
+        <g class="bot pos-l" id="bot-roffus">
+          <!-- legs and high-tops -->
+          <rect x="40" y="132" width="13" height="22" rx="4" fill="#2b2f45"/><rect x="67" y="132" width="13" height="22" rx="4" fill="#2b2f45"/>
+          <path d="M32 152 h24 a6 6 0 0 1 6 6 v2 h-30 z" fill="#ffffff"/><path d="M62 152 h24 a6 6 0 0 1 6 6 v2 h-30 z" fill="#ffffff"/>
+          <rect x="32" y="156" width="30" height="3" fill="#19b3a6"/><rect x="62" y="156" width="30" height="3" fill="#19b3a6"/>
+          <!-- body -->
+          <rect x="20" y="74" width="80" height="62" rx="16" fill="#19b3a6"/>
+          <rect x="20" y="74" width="80" height="12" rx="6" fill="#12877d"/>
+          <!-- hourly clock on the chest: the hand spins faster while talking -->
+          <circle cx="60" cy="108" r="17" fill="#c8fff6" stroke="#0d1226" stroke-width="2.5"/>
+          <g fill="#0d1226"><circle cx="60" cy="94" r="1.6"/><circle cx="74" cy="108" r="1.6"/><circle cx="60" cy="122" r="1.6"/><circle cx="46" cy="108" r="1.6"/></g>
+          <g class="vane"><line x1="60" y1="108" x2="60" y2="96" stroke="#d84b3a" stroke-width="2.5" stroke-linecap="round"/></g>
+          <circle cx="60" cy="108" r="2.4" fill="#0d1226"/>
+          <!-- arms -->
+          <rect x="4" y="82" width="16" height="38" rx="8" fill="#19b3a6"/><rect x="100" y="82" width="16" height="38" rx="8" fill="#19b3a6"/>
+          <g class="gloves" fill="#d84b3a"><circle cx="10" cy="126" r="13"/><circle cx="110" cy="126" r="13"/></g>
+          <!-- head with a wide visor -->
+          <rect x="22" y="18" width="76" height="56" rx="18" fill="#19b3a6"/>
+          <rect x="30" y="30" width="60" height="24" rx="10" fill="#0d1226"/>
+          <rect x="40" y="37" width="9" height="9" rx="2" fill="#5fe0d4"/><rect x="71" y="37" width="9" height="9" rx="2" fill="#5fe0d4"/>
+          <rect class="mouth" x="50" y="60" width="20" height="5" rx="2.5" fill="#0d1226"/>
+          <!-- headphones -->
+          <path d="M24 34 q36 -34 72 0" fill="none" stroke="#0d1226" stroke-width="4"/>
+          <rect x="14" y="30" width="12" height="22" rx="5" fill="#0d1226"/><rect x="94" y="30" width="12" height="22" rx="5" fill="#0d1226"/>
+          <!-- rookie sticker -->
+          <g transform="translate(92 128) rotate(-12)"><rect x="-19" y="-8" width="38" height="14" rx="3" fill="#ffd23f"/><text x="0" y="3" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="700" fill="#1a1300">ROOKIE</text></g>
         </g>
       </g>
 
@@ -437,8 +473,20 @@ footer a{color:var(--spot)}
           </ul>
           <div class="quirk"><b>Quirk:</b> insists on hectopascals, charges for the full data feed, and only truly shows up twice a day. His AI sibling out-forecast him for the first five days of this storm, and he will not discuss it.</div>
         </div>
+        <div class="card roffus">
+          <div class="name"><b>Roffus</b><span>Rapid Refresh Forecast System (RRFS) · NOAA/NCEP · operational since Nov 3, 2026</span></div>
+          <dl><dt>Grid</dt><dd>3 km over all of North America (13 km output for wide views)</dd><dt>Reach</dt><dd>84 hours at 00, 06, 12 and 18 UTC; 18 hours every other hour</dd><dt>Entourage</dt><dd>REFS, the RRFS-based ensemble that replaced the HREF</dd></dl>
+          <ul>
+            <li>Replaced the NAM, the HiresW and (through REFS) the HREF in one go</li>
+            <li>Runs every hour, so he always has something new to say</li>
+            <li>Its own snowfall field (ASNOW) comes straight from the model</li>
+            <li>Weeks before launch, NCEP changed how it diagnoses precipitation type, because it was over-forecasting freezing rain and under-forecasting sleet</li>
+            <li>Too new for a track record: this is his first big snowstorm</li>
+          </ul>
+          <div class="quirk"><b>Quirk:</b> a rookie with a clock on his chest and headphones on his head. He inherited Nammy's 84-hour reach and his podium.</div>
+        </div>
         <div class="card nammy">
-          <div class="name"><b>Little Nammy</b><span>North American Mesoscale · NOAA/NCEP</span></div>
+          <div class="name"><b>Little Nammy</b> <span class="retired">Retired Nov 3, 2026</span><span>North American Mesoscale · NOAA/NCEP</span></div>
           <dl><dt>Grid</dt><dd>12 km parent with a 3 km CONUS nest</dd><dt>Reach</dt><dd>84 hours (the nest stops at 60), four runs a day</dd><dt>Entourage</dt><dd>None. Borrows his starting conditions from the GFS analysis</dd></dl>
           <ul>
             <li>Over-forecasts precipitation in cold air, so snow totals balloon</li>
@@ -464,12 +512,14 @@ const OUTLINE=[[-7510,1990,-7509,1997,-7514,1997,-7509,2006,-7528,1989,-7538,198
 const CHAR = {
   ref:  {name:"The Blend", chip:"Ref", meta:"The Blend (National Blend of Models) · refereeing", tail:"36%"},
   nammy:{name:"Little Nammy", chip:"Nammy", meta:"Little Nammy · NAM · 3 km nest · 84 h reach", tail:"18%"},
+  roffus: {name:"Roffus", chip:"Roffus", meta:"Roffus · RRFS · 3 km · runs hourly · 84 h reach", tail:"18%"},
   gus:  {name:"Big Gus", chip:"Big Gus", meta:"Big Gus · GFS · 13 km global · 384 h reach", tail:"50%"},
   eccy: {name:"Eccy the Euro", chip:"Eccy", meta:"Eccy the Euro · ECMWF IFS · 9 km global · 240 h", tail:"82%"}
 };
 // Default voice tuning per bot (pitch, rate) and preferred voice names in order.
 const TUNE = {
   ref:  {pitch:1.05, rate:1.2,  prefer:["Google UK English Female","Karen","Moira","Microsoft Hazel","Microsoft Libby","Fiona","Google US English"], lang:["en-AU","en-IE","en-GB"]},
+  roffus: {pitch:1.3,  rate:1.32, prefer:["Microsoft Andrew","Microsoft Brian","Microsoft Steffan","Microsoft Eric","Aaron","Evan","Google US English","Alex","Microsoft Guy"], lang:["en-US","en-CA"]},
   nammy:{pitch:1.6,  rate:1.35, prefer:["Google UK English Female","Samantha","Microsoft Zira","Microsoft Aria","Tessa","Microsoft Jenny"], lang:["en-US"]},
   gus:  {pitch:0.78, rate:1.15, prefer:["Google US English","Microsoft David","Microsoft Mark","Microsoft Guy","Alex","Fred","Aaron","Microsoft Christopher"], lang:["en-US"]},
   eccy: {pitch:0.95, rate:1.05, prefer:["Google UK English Male","Daniel","Microsoft Ryan Online","Microsoft Thomas Online","Microsoft Oliver Online","Microsoft George","Microsoft Ryan","Arthur","Oliver","Microsoft Thomas"], lang:["en-GB","en-IE"]}
@@ -526,15 +576,17 @@ async function buildMenu(){
 }
 async function selectMenu(k){
   const it=MENU[k]; stopAll();
-  if(it.kind==="static"){ CASE=null; bout=it.bout; setTonight(it); reset(); return; }
+  if(it.kind==="static"){ CASE=null; setCast(); bout=it.bout; setTonight(it); reset(); return; }
   try{
     if(!caseCache[it.storm]) caseCache[it.storm]=await getJSON(`data/storms/${it.storm}/case.json`);
     const key=it.storm+"/"+it.boutId; if(!boutCache[key]) boutCache[key]=await getJSON(`data/storms/${it.storm}/bouts/${it.boutId}.json`);
-    CASE=caseCache[it.storm]; bout=boutCache[key]; setTonight(it,bout);
+    CASE=caseCache[it.storm]; setCast(); bout=boutCache[key]; setTonight(it,bout);
   }catch(e){ notice.hidden=false; notice.textContent="That bout couldn't load: "+e.message; return; }
   reset();
 }
 $("bout").addEventListener("change", e=>{ selectMenu(+e.target.value); });
+// Nammy (NAM) retired Nov 3, 2026; storms with RRFS runs put Roffus on the left podium instead.
+function setCast(){ const roffus=!!(CASE&&CASE.models&&CASE.models.includes("rrfs")); stage.classList.toggle("roffus-cast",roffus); stage.classList.toggle("nammy-cast",!roffus); $("plateLeft").textContent=roffus?"ROFFUS":"NAMMY"; }
 
 /* ---- stage toggle ---- */
 function setStage(mode){ stage.classList.toggle("ring", mode==="ring"); stage.classList.toggle("podiums", mode!=="ring");
@@ -682,7 +734,7 @@ function afdScreen(){
   let s=`<rect width="756" height="276" fill="#06110a"/>`; lines.forEach((l,i)=>{ s+=txt(22,48+i*16,l,{size:12,fill: i===4?"#ffd23f": i===6?"#b48cff": i===5?"#f2c230":"#8fe8a8",cls:"mono"}); }); s+=`<rect x="22" y="${48+lines.length*16-2}" width="9" height="13" fill="#8fe8a8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>`; return s;
 }
 function cardScreen(key){
-  const d={gus:["BIG GUS","Global Forecast System","~13 km global · FV3","384 h · 4 runs/day","Habit: NW shift, spin-up, flip-flops",C.gus],eccy:["ECCY THE EURO","ECMWF IFS","~9 km global","240 h · 00z / 12z","Habit: dry in big rain, drizzle elsewhere",C.eccy],nammy:["LITTLE NAMMY","North American Mesoscale","12 km + 3 km nest","84 h · 4 runs/day","Habit: snow goes BRRRR in cold air",C.nammy]}[key].slice();
+  const d={gus:["BIG GUS","Global Forecast System","~13 km global · FV3","384 h · 4 runs/day","Habit: NW shift, spin-up, flip-flops",C.gus],eccy:["ECCY THE EURO","ECMWF IFS","~9 km global","240 h · 00z / 12z","Habit: dry in big rain, drizzle elsewhere",C.eccy],nammy:["LITTLE NAMMY","North American Mesoscale","12 km + 3 km nest","84 h · 4 runs/day","Habit: snow goes BRRRR in cold air",C.nammy],roffus:["ROFFUS","Rapid Refresh Forecast System (RRFS)","3 km · all of North America","84 h at 00/06/12/18z · 18 h hourly","Rookie: operational since Nov 3, 2026","#2ec4b6"]}[key].slice();
   const o=(CASE.cards||{})[key]; if(o){ if(o.grid) d[2]=o.grid; if(o.reach) d[3]=o.reach; if(o.habit) d[4]=o.habit; }
   let s=`<rect width="756" height="276" fill="${C.sea}"/><rect x="0" y="26" width="12" height="224" fill="${d[5]}"/>`;
   s+=txt(40,96,d[0],{size:54,fill:d[5],cls:"disp"})+txt(40,124,d[1],{size:16,fill:C.ink,w:700});
@@ -720,14 +772,19 @@ function hrrrScreen(){ let s=`<rect width="756" height="276" fill="#070b18"/>`; 
 
 /* ---------- storm screens: drawn from the selected storm's case file (CASE) ---------- */
 let CASE=null;
-const RC={gfs:"#5b95f5",ifs:"#f2c230",aifs:"#b48cff",nam:"#f0812c"};
-const RN={gfs:"GFS",ifs:"ECMWF IFS",aifs:"ECMWF AIFS",nam:"NAM"};
+const RC={gfs:"#5b95f5",ifs:"#f2c230",aifs:"#b48cff",nam:"#f0812c",rrfs:"#2ec4b6"};
+const RN={gfs:"GFS",ifs:"ECMWF IFS",aifs:"ECMWF AIFS",nam:"NAM",rrfs:"RRFS"};
 const WD=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const isoDate=s=>new Date(Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10),+s.slice(11,13)));
 const initLab=i=>`${i.slice(11,13)}z ${WD[isoDate(i).getUTCDay()]}`;
 const dayLab=i=>{ const d=isoDate(i); return `${MO[d.getUTCMonth()]} ${d.getUTCDate()}`; };
 const runR=(m,i)=>CASE.runs.find(r=>r.m===m&&r.i===i);
 const isVer=()=>!!(CASE&&CASE.status==="verified"&&CASE.anl);
+const MS=()=>(CASE&&CASE.models)||["gfs","ifs","aifs","nam"];
+const Z5=()=>!!(CASE&&CASE.track==="z500");          // storms scored on the 500 mb closed low instead of the surface low
+const U=()=>Z5()?"dam":"mb";
+const pv=v=>Z5()?(+v).toFixed(1):Math.round(v);
+const LOWW=()=>Z5()?"500 mb low":"low";
 const missOf=r=>isVer()?r.err:r.dcons;
 const tgtDDHH=()=>CASE.target.slice(8,10)+CASE.target.slice(11,13);
 const bandCol=e=>e<75?"#2e9e6b":e<150?"#9bbd3a":e<300?"#e0a030":"#d84b3a";
@@ -744,7 +801,7 @@ function mapFrame(P,key){
 }
 function realBase(o={}){
   const P=makeProj(CASE.domain,14,26,330,224); let [s]=mapFrame(P,"rb"+CASE.id);
-  if(!o.noCities) Object.values(CASE.st).slice(0,8).forEach(st=>{ const [x,y]=P(st.lon,st.lat); s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2" fill="${C.ink}"/>`+txt(x-4,y+3,st.n.split(/[ –-]/)[0].slice(0,11),{size:7.5,anchor:"end",cls:"mono",op:.8}); });
+  const placed=[]; if(!o.noCities) Object.values(CASE.st).slice(0,8).forEach(st=>{ const [x,y]=P(st.lon,st.lat); if(placed.some(([a,b])=>Math.abs(a-x)<34&&Math.abs(b-y)<10)) return; placed.push([x,y]); s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2" fill="${C.ink}"/>`+txt(x-4,y+3,st.n.split(/[ –-]/)[0].slice(0,11),{size:7.5,anchor:"end",cls:"mono",op:.8}); });
   s+=`</g><rect x="${P.ox}" y="${P.oy}" width="${P.W.toFixed(1)}" height="${P.H.toFixed(1)}" fill="none" stroke="#2b2f45"/>`;
   return [s,P];
 }
@@ -752,27 +809,27 @@ function realStar(x,y,r=8){ return `<polygon points="${[...Array(10)].map((_,k)=
 function refMark(P,init,labels){
   if(isVer()){
     const pts=CASE.anl.map(a=>P(a[0],a[1])); let s=`<path d="${smoothPath(pts)}" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>`;
-    CASE.anl.forEach((a,k)=>{ const [x,y]=pts[k]; if(a[3]===tgtDDHH()){ s+=realStar(x,y,8); if(labels!==false) s+=txt(x+10,y+13,a[2]+" mb",{size:8.5,fill:"#fff",cls:"mono"}); } else if(/(00|12)$/.test(a[3])) s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.5" fill="#fff"/>`; });
+    CASE.anl.forEach((a,k)=>{ const [x,y]=pts[k]; if(a[3]===tgtDDHH()){ s+=realStar(x,y,8); if(labels!==false) s+=txt(x+10,y+13,pv(a[2])+" "+U(),{size:8.5,fill:"#fff",cls:"mono"}); } else if(/(00|12)$/.test(a[3])) s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.5" fill="#fff"/>`; });
     return s;
   }
   const c=CASE.cons[init]; if(!c) return ""; const [x,y]=P(c[0],c[1]);
-  return `<rect x="${(x-6).toFixed(1)}" y="${(y-6).toFixed(1)}" width="12" height="12" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})" fill="none" stroke="#fff" stroke-width="2"/>`+(labels!==false?txt(x+10,y+13,"consensus "+Math.round(c[2]),{size:8.5,fill:"#fff",cls:"mono"}):"");
+  return `<rect x="${(x-6).toFixed(1)}" y="${(y-6).toFixed(1)}" width="12" height="12" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})" fill="none" stroke="#fff" stroke-width="2"/>`+(labels!==false?txt(x+10,y+13,"consensus "+pv(c[2]),{size:8.5,fill:"#fff",cls:"mono"}):"");
 }
 function rightX(P){ return Math.round(P.ox+P.W+20); }
 function rtScreen(init,hl){
   let [s,P]=realBase();
-  const ms=["ifs","aifs","nam","gfs"].filter(m=>runR(m,init)); ms.sort((a,b)=>(a===hl)-(b===hl));
+  const ms=MS().slice().reverse().filter(m=>runR(m,init)); ms.sort((a,b)=>(a===hl)-(b===hl));
   ms.forEach(m=>{ const r=runR(m,init), on=!hl||m===hl; const pts=r.t.map(t=>P(t[0],t[1])); s+=`<path d="${smoothPath(pts)}" fill="none" stroke="${RC[m]}" stroke-width="${m===hl?3.4:2}" stroke-opacity="${on?1:.42}" stroke-linecap="round"/>`;
     r.t.forEach((t,k)=>{ const [x,y]=pts[k]; const key=t[3]===tgtDDHH(); if(!key&&!/(00|12)$/.test(t[3])) return; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${key?6.5:3}" fill="${C.sea}" stroke="${RC[m]}" stroke-width="2" opacity="${on?1:.5}"/>`+(key?txt(x,y+3.3,"L",{size:8.5,fill:RC[m],anchor:"middle",w:900,op:on?1:.5}):""); }); });
   s+=refMark(P,init);
   const X=rightX(P), r0=CASE.runs.find(r=>r.i===init);
-  s+=txt(X,50,`${initLab(init)} ${dayLab(init)} runs`,{size:17,cls:"disp",fill:"#ffd23f"})+txt(X,66,`${r0?r0.lead:"?"} h before ${CASE.target_label} · low at that time`,{size:10,fill:C.mute,cls:"mono"});
-  ["gfs","ifs","aifs","nam"].forEach((m,k)=>{ const r=runR(m,init), y=92+k*34, on=!hl||m===hl;
+  s+=txt(X,50,`${initLab(init)} ${dayLab(init)} runs`,{size:17,cls:"disp",fill:"#ffd23f"})+txt(X,66,`${r0?r0.lead:"?"} h before ${CASE.target_label} · ${LOWW()} at that time`,{size:10,fill:C.mute,cls:"mono"});
+  MS().forEach((m,k)=>{ const r=runR(m,init), y=92+k*34, on=!hl||m===hl;
     s+=`<rect x="${X}" y="${y-14}" width="${742-X}" height="28" rx="5" fill="${m===hl?"#1d2650":"#111733"}" stroke="${m===hl?RC[m]:"none"}"/>`+`<line x1="${X+8}" y1="${y}" x2="${X+28}" y2="${y}" stroke="${RC[m]}" stroke-width="3"/>`+txt(X+34,y+4,RN[m],{size:12,w:700,fill:on?C.ink:C.mute});
-    if(!r||!r.at){ s+=txt(X+140,y+4,(CASE.absent&&CASE.absent[m])||(m==="nam"?"not in range yet (84 h max)":"sat this one out"),{size:10.5,fill:C.mute,cls:"mono"}); return; }
+    if(!r||!r.at){ s+=txt(X+140,y+4,(CASE.absent&&CASE.absent[m])||(m==="nam"||m==="rrfs"?"not in range yet (84 h max)":"sat this one out"),{size:10.5,fill:C.mute,cls:"mono"}); return; }
     const miss=missOf(r);
-    s+=txt(X+140,y+4,miss!=null?`${miss} km`:"–",{size:13,w:900,fill:miss!=null?bandCol(miss):C.mute,cls:"mono"})+txt(X+212,y+4,isVer()&&r.dp!=null?`${r.dp>0?"+":""}${r.dp.toFixed(0)} mb`:`${Math.round(r.at[2])} mb`,{size:11,fill:C.ink,cls:"mono"})+txt(X+282,y+4,`deepest ${Math.round(r.minp)}`,{size:10,fill:C.mute,cls:"mono"}); });
-  s+=txt(X,236,isVer()?"km = miss vs the real low (★) · mb vs real":"km = distance from consensus (◇) · mb at that time",{size:9.5,fill:C.mute,cls:"mono"});
+    s+=txt(X+140,y+4,miss!=null?`${miss} km`:"–",{size:13,w:900,fill:miss!=null?bandCol(miss):C.mute,cls:"mono"})+txt(X+212,y+4,isVer()&&r.dp!=null?`${r.dp>0?"+":""}${r.dp.toFixed(Z5()?1:0)} ${U()}`:`${pv(r.at[2])} ${U()}`,{size:11,fill:C.ink,cls:"mono"})+txt(X+282,y+4,`deepest ${pv(r.minp)}`,{size:10,fill:C.mute,cls:"mono"}); });
+  s+=txt(X,236,isVer()?`km = miss vs the real ${LOWW()} (★) · ${U()} vs real`:`km = distance from consensus (◇) · ${U()} at that time`,{size:9.5,fill:C.mute,cls:"mono"});
   return s;
 }
 function trendScreen(m){
@@ -780,9 +837,9 @@ function trendScreen(m){
   if(n>1) s+=`<polyline points="${rs.map(r=>P(r.at[0],r.at[1]).map(v=>v.toFixed(1)).join(",")).join(" ")}" fill="none" stroke="${RC[m]}" stroke-width="1.4" stroke-opacity=".55" stroke-dasharray="3 3"/>`;
   rs.forEach((r,k)=>{ const [x,y]=P(r.at[0],r.at[1]); const last=k===n-1; const op=.35+.65*(k+1)/n; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${last?8:5.5}" fill="${last?RC[m]:C.sea}" stroke="${RC[m]}" stroke-width="2" opacity="${op.toFixed(2)}"/>`+txt(x,y+3,String(k+1),{size:last?9:7.5,anchor:"middle",w:900,fill:last?"#0d1226":RC[m],op:op}); });
   if(isVer()) s+=refMark(P,null,false); else if(rs.length){ const li=rs[n-1].i; s+=refMark(P,li,false); }
-  const X=rightX(P); s+=txt(X,50,`${RN[m]} · run by run`,{size:17,cls:"disp",fill:RC[m]})+txt(X,66,`where each run put the low at ${CASE.target_label}`,{size:10,fill:C.mute,cls:"mono"});
-  rs.slice(-7).forEach((r,k)=>{ const y=90+k*21, num=n-Math.min(7,n)+k+1, miss=missOf(r); s+=txt(X,y,`${num}`,{size:10,fill:RC[m],w:900,cls:"mono"})+txt(X+20,y,`${initLab(r.i)} ${dayLab(r.i)}`,{size:10.5,cls:"mono"})+txt(X+128,y,`${Math.round(r.at[2])} mb`,{size:10.5,cls:"mono"})+(miss!=null?txt(X+188,y,`${miss} km ${isVer()?"off":"from cons."}`,{size:10,fill:bandCol(miss),cls:"mono"}):""); });
-  s+=txt(X,236,isVer()?"★ real low · numbers = run order":"◇ latest consensus · numbers = run order",{size:9.5,fill:C.mute,cls:"mono"});
+  const X=rightX(P); s+=txt(X,50,`${RN[m]} · run by run`,{size:17,cls:"disp",fill:RC[m]})+txt(X,66,`where each run put the ${LOWW()} at ${CASE.target_label}`,{size:10,fill:C.mute,cls:"mono"});
+  rs.slice(-7).forEach((r,k)=>{ const y=90+k*21, num=n-Math.min(7,n)+k+1, miss=missOf(r); s+=txt(X,y,`${num}`,{size:10,fill:RC[m],w:900,cls:"mono"})+txt(X+20,y,`${initLab(r.i)} ${dayLab(r.i)}`,{size:10.5,cls:"mono"})+txt(X+128,y,`${pv(r.at[2])} ${U()}`,{size:10.5,cls:"mono"})+(miss!=null?txt(X+188,y,`${miss} km ${isVer()?"off":"from cons."}`,{size:10,fill:bandCol(miss),cls:"mono"}):""); });
+  s+=txt(X,236,isVer()?`★ real ${LOWW()} · numbers = run order`:"◇ latest consensus · numbers = run order",{size:9.5,fill:C.mute,cls:"mono"});
   return s;
 }
 function wrapText(t,n){ const w=t.split(" "); const out=[]; let l=""; w.forEach(x=>{ if((l+" "+x).trim().length>n){ out.push(l.trim()); l=x; } else l+=" "+x; }); if(l.trim()) out.push(l.trim()); return out; }
@@ -790,7 +847,7 @@ function quoteScreen(n){
   const q=CASE.q[n]; let s=`<rect width="756" height="276" fill="#06110a"/>`; if(!q) return s;
   s+=txt(24,50,q.p.toUpperCase(),{size:12,fill:"#8fe8a8",cls:"mono",w:600})+txt(24,66,"ISSUED "+q.w.replace(/^(\d{1,2})(\d\d) /,"$1:$2 "),{size:11,fill:"#5fb878",cls:"mono"});
   const L=wrapText(q.t,74).slice(0,7); L.forEach((l,i)=>{ s+=txt(24,98+i*20,l,{size:15,fill:"#ffd23f",cls:"mono"}); });
-  s+=txt(24,236,"Verbatim from the archived WPC product (IEM AFOS archive)",{size:10,fill:"#5fb878",cls:"mono"});
+  s+=txt(24,236,`Verbatim from the archived ${/WPC/.test(q.p)?"WPC":"NWS"} product (IEM AFOS archive)`,{size:10,fill:"#5fb878",cls:"mono"});
   return s;
 }
 function lineChart(valsBy,opt){
@@ -811,10 +868,10 @@ function lineChart(valsBy,opt){
   let lx=360; Object.keys(valsBy).forEach(m=>{ s+=`<line x1="${lx}" y1="32" x2="${lx+18}" y2="32" stroke="${RC[m]}" stroke-width="3"/>`+txt(lx+22,36,RN[m],{size:10,cls:"mono",fill:m===hl?C.ink:C.mute}); lx+=RN[m].length*6.4+34; });
   return s;
 }
-function errScreen(hl){ const v={}; ["gfs","ifs","aifs","nam"].forEach(m=>{ const a=CASE.inits.map(i=>{ const r=runR(m,i); return r?missOf(r):null; }); if(a.some(x=>x!=null)) v[m]=a; });
-  return lineChart(v,{min:0,unit:"km",title:isVer()?`Miss vs the real low at ${CASE.target_label}`:`Distance from the consensus low at ${CASE.target_label}`,hl,band:isVer()?75:null}); }
-function minpScreen(hl){ const v={}; ["gfs","ifs","aifs","nam"].forEach(m=>{ const a=CASE.inits.map(i=>{ const r=runR(m,i); return r?r.minp:null; }); if(a.some(x=>x!=null)) v[m]=a; });
-  const ref=isVer()?Math.min(...CASE.anl.map(a=>a[2])):null; return lineChart(v,{unit:"mb",title:"Deepest low in each run",hl,invert:true,ref,refLab:ref!=null?`real deepest ${ref} mb`:""}); }
+function errScreen(hl){ const v={}; MS().forEach(m=>{ const a=CASE.inits.map(i=>{ const r=runR(m,i); return r?missOf(r):null; }); if(a.some(x=>x!=null)) v[m]=a; });
+  return lineChart(v,{min:0,unit:"km",title:isVer()?`Miss vs the real ${LOWW()} at ${CASE.target_label}`:`Distance from the consensus ${LOWW()} at ${CASE.target_label}`,hl,band:isVer()?75:null}); }
+function minpScreen(hl){ const v={}; MS().forEach(m=>{ const a=CASE.inits.map(i=>{ const r=runR(m,i); return r?r.minp:null; }); if(a.some(x=>x!=null)) v[m]=a; });
+  const ref=isVer()?Math.min(...CASE.anl.map(a=>a[2])):null; return lineChart(v,{unit:U(),title:Z5()?"Deepest 500 mb closed low in each run":"Deepest low in each run",hl,invert:true,ref,refLab:ref!=null?`real deepest ${pv(ref)} ${U()}`:""}); }
 function qpfrScreen(key,hlSt){
   const [m,i]=key.split("|"), r=runR(m,i); const ids=Object.keys(CASE.st).filter(id=>r&&r.q&&r.q[id]!=null).slice(0,10);
   const mx=Math.max(2,...ids.map(id=>Math.max(r.q[id],CASE.st[id].lq||0))); const max=Math.ceil(mx); const x0=128,x1=458, X=v=>x0+(x1-x0)*Math.min(v,max)/max;
@@ -860,38 +917,78 @@ function z5Screen(spec){
 function rverifyScreen(){
   let [s,P]=realBase({noCities:true}); if(!isVer()) return s;
   s+=refMark(P,null,false);
-  const T=tgtDDHH(); CASE.anl.forEach(a=>{ if(a[3]===T){ const [x,y]=P(a[0],a[1]); s+=txt(x+9,y+4,a[2]+" mb",{size:8.5,fill:"#fff",cls:"mono"}); } });
+  const T=tgtDDHH(); CASE.anl.forEach(a=>{ if(a[3]===T){ const [x,y]=P(a[0],a[1]); s+=txt(x+9,y+4,pv(a[2])+" "+U(),{size:8.5,fill:"#fff",cls:"mono"}); } });
   const ranked=Object.entries(CASE.st).filter(([,v])=>v.sn!=null).sort((a,b)=>b[1].sn-a[1].sn);
-  ranked.slice(0,5).forEach(([id,st],k)=>{ const [x,y]=P(st.lon,st.lat); const v=st.sn+'"'; const w=v.length*7.2+8; const bx=k%2?x+6:x-w-5; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.4" fill="#fff"/><rect x="${bx.toFixed(1)}" y="${(y-9).toFixed(1)}" width="${w.toFixed(1)}" height="16" rx="3" fill="#ffd23f"/>`+txt(bx+4,y+3,v,{size:11,fill:"#1a1300",w:900,cls:"mono"}); });
+  const tags=[]; ranked.slice(0,5).forEach(([id,st],k)=>{ const [x,y]=P(st.lon,st.lat); if(tags.some(([a,b2])=>Math.abs(a-x)<44&&Math.abs(b2-y)<18)) return; tags.push([x,y]); const v=st.sn+'"'; const w=v.length*7.2+8; const bx=k%2?x+6:x-w-5; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.4" fill="#fff"/><rect x="${bx.toFixed(1)}" y="${(y-9).toFixed(1)}" width="${w.toFixed(1)}" height="16" rx="3" fill="#ffd23f"/>`+txt(bx+4,y+3,v,{size:11,fill:"#1a1300",w:900,cls:"mono"}); });
   const X=rightX(P); s+=txt(X,50,"VERIFICATION",{size:18,cls:"disp",fill:"#ffd23f"});
-  ranked.slice(0,7).forEach(([id,st],k)=>{ const y=76+k*20; s+=txt(X,y,st.n,{size:12,w:700})+txt(X+120,y,st.sn+'"',{size:12,w:900,fill:"#ffd23f",cls:"mono"})+(st.lq!=null?txt(X+170,y,`${st.lq}" liquid`,{size:9.5,fill:C.mute,cls:"mono"}):""); });
-  const deep=Math.min(...CASE.anl.map(a=>a[2])); s+=txt(X,232,`Real low: deepest ${deep} mb · ★ ${CASE.target_label}`,{size:10.5,fill:C.ink,cls:"mono"});
+  ranked.slice(0,7).forEach(([id,st],k)=>{ const y=76+k*20; s+=txt(X,y,st.n,{size:12,w:700})+txt(X+120,y,st.sn+'"',{size:12,w:900,fill:"#ffd23f",cls:"mono"})+(st.lq!=null&&!(CASE.snow_methods&&Object.keys(CASE.snow_methods).length)?txt(X+170,y,`${st.lq}" liquid`,{size:9.5,fill:C.mute,cls:"mono"}):""); });
+  const deep=Math.min(...CASE.anl.map(a=>a[2])); s+=txt(X,232,`Real ${LOWW()}: deepest ${pv(deep)} ${U()} · ★ ${CASE.target_label}`,{size:10.5,fill:C.ink,cls:"mono"});
   return s;
 }
 const BANDS=["Day 5–7 (96–156 h)","Day 3–4 (60–84 h)","Final 48 h (24–48 h)"];
 function bandScreen(k){
-  const b=BANDS[k]; const cols=[["track_err_km","Track miss","km"],["pressure_err_mb","Pressure","mb"],["qpf_mae_in","Rain error","in"],["z500_closed_low_err_dam","500 mb low","dam"]];
-  const rows=["gfs","ifs","aifs","nam"].map(m=>[m,CASE.sc&&CASE.sc[m]&&CASE.sc[m][b]]).filter(x=>x[1]);
+  const b=BANDS[k]; const SN=CASE.sc&&Object.values(CASE.sc).some(x=>Object.values(x).some(y=>y.snow_mae_in!=null));
+  const cols=Z5()?[["track_err_km","500 mb low miss","km"],["pressure_err_mb","Low height","dam"],["snow_mae_in","Snow error","in"],["snow_bias_in","Snow bias","in"]]
+                 :[["track_err_km","Track miss","km"],["pressure_err_mb","Pressure","mb"],SN?["snow_mae_in","Snow error","in"]:["qpf_mae_in","Rain error","in"],["z500_closed_low_err_dam","500 mb low","dam"]];
+  const rows=MS().map(m=>[m,CASE.sc&&CASE.sc[m]&&CASE.sc[m][b]]).filter(x=>x[1]);
   let s=`<rect width="756" height="276" fill="${C.sea}"/>`+txt(40,56,"SCORECARD · "+b.toUpperCase(),{size:20,cls:"disp",fill:"#ffd23f"});
   cols.forEach(([,lab,u],j)=>{ s+=txt(330+j*110,84,lab,{size:12,anchor:"middle",w:700})+txt(330+j*110,98,u,{size:9,anchor:"middle",fill:C.mute,cls:"mono"}); });
   const best={}; cols.forEach(([key])=>{ const vals=rows.map(r=>r[1][key]).filter(v=>v!=null).map(Math.abs); best[key]=vals.length?Math.min(...vals):null; });
   rows.forEach(([m,v],i)=>{ const y=128+i*30; s+=`<line x1="40" y1="${y+10}" x2="720" y2="${y+10}" stroke="#fff" stroke-opacity=".08"/>`+txt(40,y,RN[m],{size:14,w:900,fill:RC[m]})+txt(190,y,`${v.runs} runs`,{size:10,fill:C.mute,cls:"mono"});
-    cols.forEach(([key],j)=>{ const val=v[key]; if(val==null){ s+=txt(330+j*110,y,"–",{size:14,anchor:"middle",fill:C.mute}); return; } const isb=Math.abs(val)===best[key]; const sign=(key==="pressure_err_mb"||key==="z500_closed_low_err_dam")&&val>0?"+":""; s+=(isb?`<rect x="${330+j*110-34}" y="${y-15}" width="68" height="21" rx="4" fill="#2e9e6b" fill-opacity=".35"/>`:"")+txt(330+j*110,y,sign+val,{size:14,anchor:"middle",cls:"mono",w:isb?900:400,fill:isb?"#7ee0a8":C.ink}); }); });
-  s+=txt(40,244,`Averages at ${CASE.target_label}. Rain = mean absolute error vs Stage IV. Green = best.`,{size:10,fill:C.mute,cls:"mono"});
+    cols.forEach(([key],j)=>{ const val=v[key]; if(val==null){ s+=txt(330+j*110,y,"–",{size:14,anchor:"middle",fill:C.mute}); return; } const isb=Math.abs(val)===best[key]; const sign=(key==="pressure_err_mb"||key==="z500_closed_low_err_dam"||key==="snow_bias_in")&&val>0?"+":""; s+=(isb?`<rect x="${330+j*110-34}" y="${y-15}" width="68" height="21" rx="4" fill="#2e9e6b" fill-opacity=".35"/>`:"")+txt(330+j*110,y,sign+val,{size:14,anchor:"middle",cls:"mono",w:isb?900:400,fill:isb?"#7ee0a8":C.ink}); }); });
+  s+=txt(40,244,SN||Z5()?`Averages at ${CASE.target_label}. Snow = mean absolute error vs reported totals. Green = best.`:`Averages at ${CASE.target_label}. Rain = mean absolute error vs Stage IV. Green = best.`,{size:10,fill:C.mute,cls:"mono"});
   return s;
 }
 function matrixScreen(){
   const n=CASE.inits.length, x0=118, cw=Math.min(51,Math.floor(620/n)), ch=40, y0=58; let s=`<rect width="756" height="276" fill="${C.sea}"/>`;
   CASE.inits.forEach((i,k)=>{ s+=txt(x0+k*cw+cw/2,46,initLab(i),{size:cw<44?8:9,anchor:"middle",fill:C.mute,cls:"mono"}); });
-  ["gfs","ifs","aifs","nam"].forEach((m,r)=>{ const y=y0+r*(ch+6); s+=txt(x0-8,y+ch/2+4,RN[m],{size:12,anchor:"end",w:900,fill:RC[m]});
+  MS().forEach((m,r)=>{ const y=y0+r*(ch+6); s+=txt(x0-8,y+ch/2+4,RN[m],{size:12,anchor:"end",w:900,fill:RC[m]});
     CASE.inits.forEach((i,k)=>{ const x=x0+k*cw, run=runR(m,i); const e=run?missOf(run):null; if(e==null){ s+=`<rect x="${x+2}" y="${y}" width="${cw-4}" height="${ch}" rx="5" fill="none" stroke="#26305a" stroke-dasharray="3 3"/>`; return; }
       const col=bandCol(e), tc=e<75||e>=300?"#fff":"#1a1300"; s+=`<rect x="${x+2}" y="${y}" width="${cw-4}" height="${ch}" rx="5" fill="${col}"/>`+txt(x+cw/2,y+18,e,{size:12,anchor:"middle",w:900,fill:tc,cls:"mono"})+(isVer()&&run.dp!=null?txt(x+cw/2,y+31,(run.dp>0?"+":"")+run.dp.toFixed(0),{size:9,anchor:"middle",fill:tc,cls:"mono"}):""); }); });
-  s+=txt(x0,y0+4*(ch+6)+8,isVer()?"km from the real low · small number = mb too weak (+) or too deep (−)":"km from the consensus low (not verified yet)",{size:9.5,fill:C.mute,cls:"mono"});
+  s+=txt(x0,y0+4*(ch+6)+8,isVer()?`km from the real ${LOWW()} · small number = ${U()} too weak (+) or too deep (−)`:`km from the consensus ${LOWW()} (not verified yet)`,{size:9.5,fill:C.mute,cls:"mono"});
   return s;
 }
 function lessonScreen(){ const L=CASE&&CASE.lessons?CASE.lessons:["A model that holds a solution run after run earns weight.","The consensus is a starting point, not a verdict.","Check the 500 mb pattern, not just the surface L.","Watch the NAM's totals when the air is cold.","Check the ensembles before you pick a winner."]; let s=`<rect width="756" height="276" fill="${C.sea}"/>`+txt(40,56,"WHAT THE JUDGES LEARNED",{size:22,cls:"disp",fill:"#ffd23f"}); L.forEach((l,i)=>{ s+=`<circle cx="48" cy="${86+i*32}" r="5" fill="#ffd23f"/>`+txt(66,91+i*32,l,{size:15}); }); return s; }
 function titleScreen(){ let [s,P]=realBase(); const X=rightX(P); s+=txt(X,70,"WEATHERBOTS",{size:30,cls:"disp",fill:"#ffd23f"})+wrapText(CASE.name,26).map((l,k)=>txt(X,98+k*20,l,{size:16,cls:"disp",fill:C.ink})).join("")+txt(X,150,`target ${CASE.target_label}`,{size:11,fill:C.mute,cls:"mono"})+txt(X,168,`${CASE.inits.length} cycles scored · ${CASE.status}`,{size:11,fill:C.mute,cls:"mono"}); return s; }
 
+
+/* ---------- snowfall screens (storms scored on snow) ---------- */
+const SMETH={rrfs:"its own snowfall field (ASNOW)",ifs:"snowfall (liquid) × Kuchera ratio",aifs:"snowfall (liquid) × Kuchera ratio",gfs:"precip × Kuchera where GFS says snow",nam:"precip × Kuchera"};
+const snowCol=(e)=>{ const a=Math.abs(e); return a<2?"#2e9e6b":a<4?"#9bbd3a":a<7?"#e0a030":"#d84b3a"; };
+function snowrScreen(key,hlSt){
+  const [m,i]=key.split("|"), r=runR(m,i); const ids=Object.keys(CASE.st).filter(id=>r&&r.s&&r.s[id]!=null);
+  const n=Math.max(1,ids.length), rh=Math.min(20.5,200/n);
+  const mx=Math.max(4,...ids.map(id=>Math.max(r.s[id],CASE.st[id].sn||0))); const step=mx>16?4:2, max=Math.ceil(mx/step)*step; const x0=150,x1=452, X=v=>x0+(x1-x0)*Math.min(v,max)/max;
+  let s=`<rect width="756" height="276" fill="${C.sea}"/>`;
+  for(let v=0;v<=max;v+=step){ s+=`<line x1="${X(v)}" y1="32" x2="${X(v)}" y2="246" stroke="#fff" stroke-opacity=".07"/>`+txt(X(v),247,v+'"',{size:8,fill:C.mute,anchor:"middle",cls:"mono"}); }
+  ids.forEach((id,k)=>{ const st=CASE.st[id], y=32+k*rh, f=r.s[id], on=id===hlSt, bh=Math.max(6,rh-8);
+    s+=txt(x0-8,y+rh/2+3.5,st.n,{size:rh<18?9.5:11,anchor:"end",w:on?900:400,fill:on?"#ffd23f":C.ink})+`<rect x="${x0}" y="${(y+(rh-bh)/2).toFixed(1)}" width="${Math.max(0,X(f)-x0).toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${RC[m]}" opacity="${on?1:.78}"/>`+(st.sn!=null?`<rect x="${(X(st.sn)-1.5).toFixed(1)}" y="${(y+1).toFixed(1)}" width="3" height="${(rh-2).toFixed(1)}" rx="1" fill="#fff"/>`:"")+txt(x1+8,y+rh/2+3.5,st.sn!=null?`${f.toFixed(1)}" vs ${st.sn}"`:`${f.toFixed(1)}"`,{size:rh<18?9:10,cls:"mono",fill:on?"#ffd23f":C.mute,w:on?700:400}); });
+  const hs=CASE.st[hlSt]; s+=txt(650,62,RN[m],{size:15,anchor:"middle",w:900,fill:RC[m]})+txt(650,78,initLab(i)+" "+dayLab(i)+" · "+(r?r.lead:"?")+" h",{size:11,anchor:"middle",fill:C.mute,cls:"mono"});
+  if(hs&&r&&r.s&&r.s[hlSt]!=null){ s+=txt(650,114,hs.n,{size:13,anchor:"middle",w:700,fill:"#ffd23f"})+txt(650,142,`${r.s[hlSt].toFixed(1)}"`,{size:28,anchor:"middle",w:900,fill:RC[m],cls:"mono"})+txt(650,162,hs.sn!=null?`forecast snow · observed ${hs.sn}"`:"forecast snow",{size:10,anchor:"middle",fill:C.mute,cls:"mono"}); }
+  if(r&&r.sb!=null) s+=txt(650,190,`all points: bias ${r.sb>0?"+":""}${r.sb.toFixed(1)}" · error ${r.sm.toFixed(1)}"`,{size:9.5,anchor:"middle",fill:C.ink,cls:"mono"});
+  s+=txt(650,214,SMETH[m]||"",{size:9.5,anchor:"middle",fill:C.mute,cls:"mono"})+txt(650,230,"white tick = observed",{size:9.5,anchor:"middle",fill:C.mute,cls:"mono"});
+  return s;
+}
+function snowtabScreen(id){
+  const st=CASE.st[id]; const n=CASE.inits.length, x0=112, cw=Math.min(51,Math.floor(632/n)), ch=36, y0=64; let s=`<rect width="756" height="276" fill="${C.sea}"/>`;
+  s+=txt(24,44,`${st?st.n:id} · storm-total snow, every run`,{size:14,w:900,fill:"#ffd23f"})+(st&&st.sn!=null?txt(740,44,`observed ${st.sn}"`,{size:13,anchor:"end",w:900,cls:"mono"}):"");
+  CASE.inits.forEach((i,k)=>{ s+=txt(x0+k*cw+cw/2,58,initLab(i).replace(" ",""),{size:cw<44?7.5:8.5,anchor:"middle",fill:C.mute,cls:"mono"}); });
+  MS().forEach((m,r)=>{ const y=y0+r*(ch+6); s+=txt(x0-8,y+ch/2+4,RN[m],{size:11,anchor:"end",w:900,fill:RC[m]});
+    CASE.inits.forEach((i,k)=>{ const x=x0+k*cw, run=runR(m,i); const v=run&&run.s?run.s[id]:null; if(v==null){ s+=`<rect x="${x+2}" y="${y}" width="${cw-4}" height="${ch}" rx="5" fill="none" stroke="#26305a" stroke-dasharray="3 3"/>`; return; }
+      const e=st&&st.sn!=null?v-st.sn:0, col=st&&st.sn!=null?snowCol(e):"#3a4266", tc=Math.abs(e)<2||Math.abs(e)>=7?"#fff":"#1a1300";
+      s+=`<rect x="${x+2}" y="${y}" width="${cw-4}" height="${ch}" rx="5" fill="${col}"/>`+txt(x+cw/2,y+ch/2+4,v.toFixed(1),{size:cw<44?10:11.5,anchor:"middle",w:900,fill:tc,cls:"mono"}); }); });
+  s+=txt(x0,y0+MS().length*(ch+6)+10,"inches · green within 2\" of observed · dashed = run didn't reach the storm",{size:9.5,fill:C.mute,cls:"mono"});
+  return s;
+}
+function imgScreen(){
+  const o=CASE.obs_img; let s=`<rect width="756" height="276" fill="${C.sea}"/>`; if(!o) return s;
+  const [cx,cy,cw,ch]=o.crop, H=220, W=Math.round(H*cw/ch);
+  s+=`<svg x="8" y="28" width="${W}" height="${H}" viewBox="${cx} ${cy} ${cw} ${ch}" preserveAspectRatio="xMidYMid slice"><image href="data/storms/${CASE.id}/${o.file}" width="${o.w}" height="${o.h}"/></svg><rect x="8" y="28" width="${W}" height="${H}" fill="none" stroke="#2b2f45"/>`;
+  const X=W+26; s+=txt(X,52,"OBSERVED SNOWFALL",{size:17,cls:"disp",fill:"#ffd23f"})+txt(X,68,o.credit,{size:9,fill:C.mute,cls:"mono"});
+  const ranked=Object.entries(CASE.st).filter(([,v])=>v.sn!=null).sort((a,b)=>b[1].sn-a[1].sn);
+  ranked.slice(0,8).forEach(([id,st],k)=>{ const y=92+k*19; s+=txt(X,y,st.n,{size:11.5,w:700})+txt(740,y,st.sn+'"',{size:12,w:900,fill:"#ffd23f",cls:"mono",anchor:"end"}); });
+  return s;
+}
 /* ---------- MOS screens (archived storms where only point guidance survives) ---------- */
 const Q12LAB=["none",".01–.09",".10–.24",".25–.49",".50–.99","1.00–1.99","2.00+"];
 const SNWLAB={0:"none",1:"T–2\"",2:"2–4\"",4:"4–6\"",6:"6–8\"",8:"8\"+"};
@@ -941,6 +1038,9 @@ function renderScreen(spec){
     case "minp": s=minpScreen(a); break;
     case "trend": s=trendScreen(a); break;
     case "mos": s=mosScreen(a); break;
+    case "snowr": s=snowrScreen(a,parts[2]); break;
+    case "snowtab": s=snowtabScreen(a); break;
+    case "obsimg": s=imgScreen(); break;
     case "mostab": s=mostabScreen(a); break;
     case "qpfr": s=qpfrScreen(a,parts[2]); break;
     case "z5": s=z5Screen(a); break;
@@ -1008,7 +1108,7 @@ function defaultVoice(key, taken){
 function buildVoiceGrid(){
   const grid=$("voicegrid"); grid.innerHTML="";
   const taken=new Set(); let saved={}; try{ saved=JSON.parse(localStorage.getItem("wb-voices-2")||"{}"); }catch(e){ saved={}; }
-  ["eccy","gus","nammy","ref"].forEach(key=>{
+  ["eccy","gus","roffus","nammy","ref"].forEach(key=>{
     userSet=saved; let v = saved[key] && saved[key].name && voices.find(x=>x.name===saved[key].name); if(!v) v=defaultVoice(key,taken); if(v) taken.add(v.name);
     picked[key]={voice:v, pitch: (saved[key]&&saved[key].pitch)||TUNE[key].pitch, rate:(saved[key]&&saved[key].rate)||TUNE[key].rate};
     const lab=document.createElement("label"); lab.innerHTML="<b>"+CHAR[key].name+"</b>";
@@ -1023,7 +1123,7 @@ function buildVoiceGrid(){
     const pl=document.createElement("span"); pl.textContent="pitch"; const rl=document.createElement("span"); rl.textContent="pace";
     tune.append(pl,p,rl,r);
     const test=document.createElement("button"); test.type="button"; test.textContent="Test voice";
-    const sample={gus:"Nine eighty-three millibars. I'm not moving.", eccy:"Hectopascals. And I am, as ever, right on average.", nammy:"Forty inches! Everybody gets forty!", ref:"Round one. Protect yourselves at all times."}[key];
+    const sample={roffus:"New model. Three kilometers. I run every hour, so ask me again in sixty minutes.", gus:"Nine eighty-three millibars. I'm not moving.", eccy:"Hectopascals. And I am, as ever, right on average.", nammy:"Forty inches! Everybody gets forty!", ref:"Round one. Protect yourselves at all times."}[key];
     test.addEventListener("click", ()=>{ if(!hasSpeech) return; synth.cancel(); speakText(sample, key, ++utterToken, ()=>{}); });
     lab.append(sel,tune,test); grid.appendChild(lab);
   });
@@ -1043,6 +1143,10 @@ function sayable(t){
     .replace(/\bSREF\b/g,"shref")
     .replace(/\bMOS\b/g,"moss")
     .replace(/\bUKMET\b/g,"you kay met")
+    .replace(/\bRRFS\b/g,"Roffus")
+    .replace(/\bREFS\b/g,"refs")
+    .replace(/\bAI-?GE?FS\b/g,m=>m.replace("-","").split("").join(" "))
+    .replace(/(\d)\s*dam\b/g,"$1 decameters")
     .replace(/(\d?)\s*\bmb\b|(\d)mb\b/gi,(m,d1,d2,off,str)=>{
       // "a 978 millibar low", "500 millibar heights" (used as an adjective); "deepened 21 millibars" otherwise
       const d=(d1||d2||""), next=(str.slice(off+m.length).match(/^\s+([A-Za-z]+)/)||[])[1]||"";

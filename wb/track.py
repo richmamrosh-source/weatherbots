@@ -44,13 +44,13 @@ def minima(f, win_km=220.0, cap=1016.0, box=None):
     return out
 
 
-def track(fields_by_time, anchor_time, anchor_box, step_km=750):
+def track(fields_by_time, anchor_time, anchor_box, step_km=750, cap=1016.0, win_km=220.0):
     """Anchor on the deepest low inside anchor_box (lon0, lat0, lon1, lat1) at anchor_time, then follow
     the nearest minimum backward and forward through the other times."""
     times = sorted(t for t, f in fields_by_time.items() if f is not None)
     if not times:
         return {}
-    mins = {t: minima(fields_by_time[t]) for t in times}
+    mins = {t: minima(fields_by_time[t], win_km=win_km, cap=cap) for t in times}
     at = anchor_time if anchor_time in mins else min(times, key=lambda t: abs((t - anchor_time).total_seconds()))
     lo0, la0, lo1, la1 = anchor_box
     cand = [m for m in mins[at] if la0 <= m[0] <= la1 and lo0 <= m[1] <= lo1]

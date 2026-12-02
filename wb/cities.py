@@ -21,7 +21,7 @@ CITIES = [
     ("KRHI", "Rhinelander", "WI", 45.63, -89.47), ("KAUW", "Wausau", "WI", 44.93, -89.63), ("KEAU", "Eau Claire", "WI", 44.87, -91.48),
     ("KLSE", "La Crosse", "WI", 43.88, -91.25), ("KMQT", "Marquette", "MI", 46.53, -87.55), ("KSTC", "St. Cloud", "MN", 45.54, -94.05),
     ("KINL", "International Falls", "MN", 48.56, -93.40),
-    ("KDLH", "Duluth", "MN", 46.84, -92.19), ("KIND", "Indianapolis", "IN", 39.73, -86.27), ("KSTL", "St. Louis", "MO", 38.75, -90.37),
+    ("KPAH", "Paducah", "KY", 37.06, -88.77), ("KCOU", "Columbia", "MO", 38.82, -92.22), ("KDLH", "Duluth", "MN", 46.84, -92.19), ("KIND", "Indianapolis", "IN", 39.73, -86.27), ("KSTL", "St. Louis", "MO", 38.75, -90.37),
     ("KMCI", "Kansas City", "MO", 39.30, -94.71), ("KDSM", "Des Moines", "IA", 41.53, -93.66), ("KOMA", "Omaha", "NE", 41.30, -95.89),
     ("KLNK", "Lincoln", "NE", 40.85, -96.76), ("KICT", "Wichita", "KS", 37.65, -97.43), ("KTOP", "Topeka", "KS", 39.07, -95.63),
     ("KOKC", "Oklahoma City", "OK", 35.39, -97.60), ("KTUL", "Tulsa", "OK", 36.20, -95.89), ("KDFW", "Dallas–Fort Worth", "TX", 32.90, -97.04),
@@ -35,7 +35,16 @@ CITIES = [
     ("KRNO", "Reno", "NV", 39.50, -119.77), ("KFLG", "Flagstaff", "AZ", 35.14, -111.67),
 ]
 
-BY_ID = {c[0]: c for c in CITIES}
+# Storm-report points (spotter, co-op, CoCoRaHS) used to verify snowfall where no climate-report station is close.
+# Not used by the WPC watcher. Ids start with X.
+SPOTTERS = [
+    ("XFRV", "French Village (5 N)", "MO", 38.04, -90.39), ("XFAR", "Farmington (2 N)", "MO", 37.81, -90.42),
+    ("XSTG", "Ste. Genevieve", "MO", 37.98, -90.05), ("XPRV", "Perryville", "MO", 37.73, -89.87),
+    ("XSUL", "Sullivan", "MO", 38.21, -91.16), ("XREN", "Renault (2 NW)", "IL", 38.17, -90.15),
+    ("XDYR", "Dyersburg", "TN", 36.03, -89.39), ("XUIN", "Quincy (2 S)", "IL", 39.91, -91.39),
+]
+
+BY_ID = {c[0]: c for c in CITIES + SPOTTERS}
 
 STATE_NAMES = {
     "MA": "Massachusetts", "RI": "Rhode Island", "CT": "Connecticut", "NY": "New York", "NJ": "New Jersey", "PA": "Pennsylvania",

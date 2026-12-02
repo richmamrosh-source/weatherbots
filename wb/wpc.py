@@ -32,6 +32,8 @@ def _read(url):
         g = pygrib.open(p)
         m = g.message(1)
         v = np.ma.filled(m.values, np.nan).astype("f4")
+        if np.nanmax(v) <= 1.0001:  # WPC encodes probability as a 0-1 fraction; thresholds here are percent
+            v = v * 100.0
         cache = os.path.join(WORK, "wpc_latlon.npz")
         if os.path.exists(cache):
             z = np.load(cache)

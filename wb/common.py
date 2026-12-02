@@ -37,7 +37,9 @@ def ymdh(t):
 
 def http_get(url, rng=None, tries=6, timeout=120):
     last = None
-    for k in range(tries):
+    k = -1
+    while k + 1 < tries:
+        k += 1
         try:
             h = dict(UA)
             if rng:
@@ -48,8 +50,10 @@ def http_get(url, rng=None, tries=6, timeout=120):
             if e.code in (403, 404):
                 raise
             last = e
-            if e.code in (429, 503):  # throttled: back off harder
-                time.sleep(5 * (k + 1))
+            if e.code in (429, 503):  # throttled: back off harder, and allow extra attempts
+                time.sleep(8 * (k + 1))
+                if k == tries - 1 and tries < 10:
+                    tries += 4
         except Exception as e:  # network hiccup
             last = e
         time.sleep(2 * (k + 1))

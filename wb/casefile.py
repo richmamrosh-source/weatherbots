@@ -29,16 +29,19 @@ def near_place(lat, lon):
 
 def build(state):
     ver = state.get("verification") or {}
+    z500 = state.get("track_field") == "z500"
+    rnd = (lambda v: round(v, 1)) if z500 else (lambda v: round(v))
     runs = []
     inits = sorted(state["cycles"])
     for i in inits:
         for m, r in sorted(state["cycles"][i]["runs"].items()):
-            x = dict(m=m, i=i, lead=r["lead_h"], t=[[p[0], p[1], round(p[2]), ddhh(p[3])] for p in r["track"]],
+            x = dict(m=m, i=i, lead=r["lead_h"], t=[[p[0], p[1], rnd(p[2]), ddhh(p[3])] for p in r["track"]],
                      minp=r.get("minp"))
             if r.get("at"):
                 x["at"] = [r["at"][0], r["at"][1], round(r["at"][2], 1)]
             for k_src, k_dst in (("dcons_km", "dcons"), ("err_km", "err"), ("dp_mb", "dp"), ("qpf", "q"), ("qpf_bias_in", "qb"),
-                                 ("qpf_mae_in", "qm"), ("z500_min_dam", "zmin"), ("z500_rmse_m", "zr"), ("z500_low_err_dam", "zerr")):
+                                 ("qpf_mae_in", "qm"), ("z500_min_dam", "zmin"), ("z500_rmse_m", "zr"), ("z500_low_err_dam", "zerr"),
+                                 ("snow", "s"), ("snow_bias_in", "sb"), ("snow_mae_in", "sm")):
                 if r.get(k_src) is not None:
                     x[k_dst] = r[k_src]
             runs.append(x)
@@ -64,7 +67,11 @@ def build(state):
         domain=state["domain"], target=state["target"], target_label=label(state["target"]), window=state["window"],
         inits=inits, runs=runs,
         cons={i: state["cycles"][i]["consensus"] for i in inits if state["cycles"][i].get("consensus")},
-        anl=[[a[0], a[1], round(a[2]), ddhh(a[3])] for a in ver.get("analysis_track", [])] or None,
+        anl=[[a[0], a[1], rnd(a[2]), ddhh(a[3])] for a in ver.get("analysis_track", [])] or None,
+        models=[m for m in ("gfs", "ifs", "aifs", "rrfs", "nam") if any(r["m"] == m for r in runs)],
+        track="z500" if z500 else "msl",
+        snow_methods={r["model"]: r["snow_method"] for c in state["cycles"].values() for r in c["runs"].values() if r.get("snow_method")},
+        snow_src=state.get("snow_report_source"),
         anl_zmin=ver.get("z500_anl_min_dam"),
         st=st, sc=ver.get("scorecard"),
         q=[dict(w=q["issued_est"], p=q["product"], t=q["text"]) for q in state.get("quotes", [])],
@@ -72,7 +79,7 @@ def build(state):
         lessons=state.get("lessons"),
     )
     prev = read_json(os.path.join(STORMS, state["id"], "case.json"), {}) or {}
-    for k in ("mos", "mos_obs12", "absent", "cards"):  # hand-curated extras for archived storms
+    for k in ("mos", "mos_obs12", "absent", "cards", "obs_img"):  # hand-curated extras for archived storms
         if k in prev:
             case[k] = prev[k]
     write_json(os.path.join(STORMS, state["id"], "case.json"), case, compact=True)

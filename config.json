@@ -11,6 +11,6 @@
   },
   "backfill_days": 6.5,
   "close_after_hours": 30,
-  "models": ["gfs", "ifs", "aifs", "nam"],
+  "models": ["gfs", "ifs", "aifs", "rrfs"],
   "stations_per_storm": 10
 }
