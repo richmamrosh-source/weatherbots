@@ -519,7 +519,7 @@ const CHAR = {
 // Default voice tuning per bot (pitch, rate) and preferred voice names in order.
 const TUNE = {
   ref:  {pitch:1.05, rate:1.2,  prefer:["Google UK English Female","Karen","Moira","Microsoft Hazel","Microsoft Libby","Fiona","Google US English"], lang:["en-AU","en-IE","en-GB"]},
-  roffus: {pitch:1.3,  rate:1.32, prefer:["Microsoft Andrew","Microsoft Brian","Microsoft Steffan","Microsoft Eric","Aaron","Evan","Google US English","Alex","Microsoft Guy"], lang:["en-US","en-CA"]},
+  roffus: {pitch:1.3,  rate:1.15, prefer:["Microsoft Andrew","Microsoft Brian","Microsoft Steffan","Microsoft Eric","Aaron","Evan","Google US English","Alex","Microsoft Guy"], lang:["en-US","en-CA"]},
   nammy:{pitch:1.6,  rate:1.35, prefer:["Google UK English Female","Samantha","Microsoft Zira","Microsoft Aria","Tessa","Microsoft Jenny"], lang:["en-US"]},
   gus:  {pitch:0.78, rate:1.15, prefer:["Google US English","Microsoft David","Microsoft Mark","Microsoft Guy","Alex","Fred","Aaron","Microsoft Christopher"], lang:["en-US"]},
   eccy: {pitch:0.95, rate:1.05, prefer:["Google UK English Male","Daniel","Microsoft Ryan Online","Microsoft Thomas Online","Microsoft Oliver Online","Microsoft George","Microsoft Ryan","Arthur","Oliver","Microsoft Thomas"], lang:["en-GB","en-IE"]}
@@ -1144,6 +1144,7 @@ function sayable(t){
     .replace(/\bMOS\b/g,"moss")
     .replace(/\bUKMET\b/g,"you kay met")
     .replace(/\bRRFS\b/g,"Roffus")
+    .replace(/\bSte?\.\s+(?=[A-Z])/g,"Saint ")   // St. Louis, Ste. Genevieve: say "Saint", no pause at the dot
     .replace(/\bREFS\b/g,"refs")
     .replace(/\bAI-?GE?FS\b/g,m=>m.replace("-","").split("").join(" "))
     .replace(/(\d)\s*dam\b/g,"$1 decameters")
