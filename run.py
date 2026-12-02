@@ -8,6 +8,12 @@ import argparse
 import datetime as dt
 import os
 import sys
+import time
+
+START = time.time()
+# Stop starting new model cycles after this many minutes, so the job can save its work before the
+# Actions time limit. The next scheduled run continues where this one stopped.
+BUDGET_MIN = float(os.environ.get("WB_BUDGET_MIN", "80"))
 
 from wb.common import config, utcnow, iso, parse_iso, log
 from wb import storm as S
@@ -29,12 +35,23 @@ def cycle_inits(state, now, cfg):
 def handle_storm(state, now, cfg, write_bouts=True):
     inits = cycle_inits(state, now, cfg)
     models = cfg["models"]
+    out_of_time = False
     for t in inits:
+        if (time.time() - START) / 60 > BUDGET_MIN:
+            log(f"{state['id']}: time budget reached; the next run continues the backfill")
+            out_of_time = True
+            break
         key = iso(t)
         cyc = state["cycles"].get(key)
-        recent = (now - t) < dt.timedelta(hours=48)
-        if cyc and (len(cyc["runs"]) >= len(models) or not recent):
+        # retry a model only if this run can reach the storm and it is missing (e.g. a throttled download)
+        missing = [m for m in models if not (cyc and m in cyc["runs"])
+                   and cycle.needed(state, m, t)[cycle.track_field(state)]]
+        if cyc and not missing:
             continue
+        if cyc and (now - t) > dt.timedelta(days=4) and cyc.get("tries", 0) >= 3:
+            continue  # give up on a run that keeps failing
+        if cyc:
+            cyc["tries"] = cyc.get("tries", 0) + 1
         log(f"{state['id']}: processing cycle {key}")
         cycle.process(state, t, models)
         S.save(state)
@@ -50,11 +67,11 @@ def handle_storm(state, now, cfg, write_bouts=True):
     # bout for the newest cycle with at least two models
     done = [i for i in sorted(state["cycles"]) if len(state["cycles"][i]["runs"]) >= 2]
     have = {b.get("init") for b in state.get("bouts", []) if b["id"] != "final"}
-    if write_bouts and done and done[-1] not in have and state["status"] == "live":
+    if write_bouts and not out_of_time and done and done[-1] not in have and state["status"] == "live":
         bout.write(state, done[-1], cfg)
     # verification once the storm is over
     end = parse_iso(state["window"]["end"])
-    if state["status"] == "live" and now >= end + dt.timedelta(hours=cfg["close_after_hours"]):
+    if state["status"] == "live" and not out_of_time and now >= end + dt.timedelta(hours=cfg["close_after_hours"]):
         log(f"{state['id']}: verifying")
         verify.score(state)
         if write_bouts and done:
