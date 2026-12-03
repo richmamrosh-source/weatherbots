@@ -1,0 +1,116 @@
+{
+ "title": "Cycle 12z Thu Dec 3",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Thu Dec 3: 1003 mb, 245 km east of Salt Lake City."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Thu Dec 3. 36 hours until 00z Sat Dec 5. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-03T12Z",
+   "cap": "12z Thu Dec 3 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "I've got it: 1002 mb, 155 km northeast of Salt Lake City. Deepest 1002 mb.",
+   "screen": "rt:2026-12-03T12Z:gfs",
+   "cap": "12z Thu Dec 3 \u00b7 GFS highlighted",
+   "note": "GFS 12z Thu Dec 3: 1002 mb at 00z Sat Dec 5, 130 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Right here: 1005 mb, 270 km west of Denver. Deepest 1004 mb.",
+   "screen": "rt:2026-12-03T12Z:rrfs",
+   "cap": "12z Thu Dec 3 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Thu Dec 3: 1005 mb at 00z Sat Dec 5, 132 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Roffus is the farthest from consensus: 132 km.",
+   "screen": "err:rrfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 282 km southeast since 00z Thu Dec 3. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 00z Thu Dec 3: 282 km."
+  },
+  {
+   "who": "eccy",
+   "text": "Moved 282 km and calls it intelligence."
+  },
+  {
+   "who": "gus",
+   "text": "And I'm 2 mb deeper than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Salt Lake City.",
+   "screen": "snowr:rrfs|2026-12-03T12Z:KSLC",
+   "cap": "RRFS 12z Thu Dec 3 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "roffus",
+   "text": "1.3 inches of snow for Salt Lake City. Bring a shovel."
+  },
+  {
+   "who": "gus",
+   "text": "0.0 inches. Some of us don't panic.",
+   "screen": "snowr:gfs|2026-12-03T12Z:KSLC",
+   "cap": "GFS 12z Thu Dec 3 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-03T12Z,rrfs|2026-12-03T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "roffus",
+   "text": "My closed low bottoms at 546.7 dam. Yours, 547.8. Deeper trough, stronger storm."
+  },
+  {
+   "who": "gus",
+   "text": "We'll see who closes it off first."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"Ensemble members vary considerably (other than the AIFS members that are almost all fast), but the means generally show troughing in the West by Friday--a faster solution closer to the AIFS/CMC than the EC/GFS/AIGFS.\"",
+   "screen": "quote:4",
+   "cap": "WPC Extended Forecast Discussion \u00b7 243 AM EST Sat Nov 28 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 243 AM EST Sat Nov 28 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "That is a statement about the guidance, Gus, not a fan letter."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Thu Dec 3: consensus has 1003 mb, 245 km east of Salt Lake City. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-03T12Z",
+   "cap": "12z Thu Dec 3 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026120312",
+ "init": "2026-12-03T12Z",
+ "mode": "template",
+ "written": "2026-12-03T21Z",
+ "storm": "2026-12-05-west"
+}
