@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-02T04Z",
+ "updated": "2026-12-03T11Z",
  "storms": [
+  {
+   "id": "2026-12-05-west",
+   "name": "West snowstorm, Dec 5, 2026",
+   "status": "live",
+   "target": "2026-12-05T00Z",
+   "region": "West",
+   "bouts": [
+    {
+     "id": "2026120300",
+     "title": "Cycle 00z Thu Dec 3",
+     "init": "2026-12-03T00Z",
+     "mode": "template"
+    }
+   ]
+  },
   {
    "id": "2026-11-26-mid-mississippi-valley",
    "name": "Thanksgiving Storm of 2026",
