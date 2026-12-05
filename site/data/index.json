@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04Z",
+ "updated": "2026-12-05T17Z",
  "storms": [
   {
    "id": "2026-12-07-northeast",
@@ -7,7 +7,14 @@
    "status": "live",
    "target": "2026-12-07T12Z",
    "region": "Northeast",
-   "bouts": []
+   "bouts": [
+    {
+     "id": "2026120500",
+     "title": "Cycle 00z Sat Dec 5",
+     "init": "2026-12-05T00Z",
+     "mode": "template"
+    }
+   ]
   },
   {
    "id": "2026-12-05-west",
@@ -26,6 +33,12 @@
      "id": "2026120312",
      "title": "Cycle 12z Thu Dec 3",
      "init": "2026-12-03T12Z",
+     "mode": "template"
+    },
+    {
+     "id": "2026120400",
+     "title": "Cycle 00z Fri Dec 4",
+     "init": "2026-12-04T00Z",
      "mode": "template"
     }
    ]

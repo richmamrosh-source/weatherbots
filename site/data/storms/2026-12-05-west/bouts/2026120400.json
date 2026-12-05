@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 00z Fri Dec 4",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 00z Fri Dec 4: 1003 mb, 165 km east of Salt Lake City."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 00z Fri Dec 4. 24 hours until 00z Sat Dec 5. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-04T00Z",
+   "cap": "00z Fri Dec 4 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 1001 mb, 145 km east of Salt Lake City. Deepest 1001 mb.",
+   "screen": "rt:2026-12-04T00Z:gfs",
+   "cap": "00z Fri Dec 4 \u00b7 GFS highlighted",
+   "note": "GFS 00z Fri Dec 4: 1001 mb at 00z Sat Dec 5, 29 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Put it on the board: 1004 mb, 165 km east of Salt Lake City. Deepest 1004 mb.",
+   "screen": "rt:2026-12-04T00Z:ifs",
+   "cap": "00z Fri Dec 4 \u00b7 IFS highlighted",
+   "note": "IFS 00z Fri Dec 4: 1004 mb at 00z Sat Dec 5, 9 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 1004 mb, 150 km east of Salt Lake City. Deepest 1004 mb.",
+   "screen": "rt:2026-12-04T00Z:aifs",
+   "cap": "00z Fri Dec 4 \u00b7 AIFS highlighted",
+   "note": "AIFS 00z Fri Dec 4: 1004 mb at 00z Sat Dec 5, 15 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "I've got it: 1005 mb, 200 km east of Salt Lake City. Deepest 1002 mb.",
+   "screen": "rt:2026-12-04T00Z:rrfs",
+   "cap": "00z Fri Dec 4 \u00b7 RRFS highlighted",
+   "note": "RRFS 00z Fri Dec 4: 1005 mb at 00z Sat Dec 5, 40 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Roffus is the farthest from consensus: 40 km.",
+   "screen": "err:rrfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 179 km northwest since 12z Thu Dec 3. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 12z Thu Dec 3: 179 km."
+  },
+  {
+   "who": "eccy",
+   "text": "179 km in one cycle. Is the weathervane driving?"
+  },
+  {
+   "who": "gus",
+   "text": "And I'm 1 mb deeper than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Cheyenne.",
+   "screen": "snowr:rrfs|2026-12-04T00Z:KCYS",
+   "cap": "RRFS 00z Fri Dec 4 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "roffus",
+   "text": "7.8 inches of snow for Cheyenne. Bring a shovel."
+  },
+  {
+   "who": "eccy",
+   "text": "0.2 inches. Some of us don't panic.",
+   "screen": "snowr:ifs|2026-12-04T00Z:KCYS",
+   "cap": "IFS 00z Fri Dec 4 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-04T00Z,ifs|2026-12-04T00Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 547.8 dam. Yours, 548.5. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "We'll see who closes it off first."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"The EC EFI footprint for snowfall is also consistent in highlighting southeast WY across much of the CO Front Range and CO High Plains with values of 0.\"",
+   "screen": "quote:6",
+   "cap": "WPC Heavy Snow & Icing Discussion \u00b7 252 AM EST Fri Dec 4 2026",
+   "note": "Verbatim, WPC Heavy Snow & Icing Discussion, 252 AM EST Fri Dec 4 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 00z Fri Dec 4: consensus has 1003 mb, 165 km east of Salt Lake City. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-04T00Z",
+   "cap": "00z Fri Dec 4 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026120400",
+ "init": "2026-12-04T00Z",
+ "mode": "template",
+ "written": "2026-12-05T17Z",
+ "storm": "2026-12-05-west"
+}
