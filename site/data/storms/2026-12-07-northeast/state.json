@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-07-northeast",
+ "name": "Northeast snowstorm, Dec 7, 2026",
+ "region": "Northeast",
+ "opened": "2026-12-05T02Z",
+ "source": "wpc",
+ "status": "live",
+ "target": "2026-12-07T12Z",
+ "window": {
+  "start": "2026-12-07T00Z",
+  "end": "2026-12-08T00Z"
+ },
+ "bbox": [
+  -78.41,
+  48.16,
+  -63.56,
+  51.89
+ ],
+ "domain": [
+  -88.4,
+  40.2,
+  -55.6,
+  55.9
+ ],
+ "stations": [
+  "KCAR",
+  "KBGR",
+  "KBTV",
+  "KPWM",
+  "KCON",
+  "KALB",
+  "KBOS",
+  "KSYR",
+  "KORH",
+  "KBDL"
+ ],
+ "wpc": {
+  "first_init": "2026-12-05T00Z",
+  "latest_init": "2026-12-05T00Z",
+  "history": []
+ },
+ "cycles": {},
+ "bouts": [],
+ "quotes": [
+  {
+   "product": "WPC Extended Forecast Discussion",
+   "pil": "PMDEPD",
+   "issued_est": "240 AM EST Wed Dec 2 2026",
+   "issued_iso": "2026-12-02T07:40Z",
+   "text": "After continued spread in the 12Z runs (the ECMWF on the southern side of the envelope), the recent 00Z models have converged better on the track and timing of the surface low moving across the Ohio Valley and Northeast Sunday into Monday, due to better agreement with northern stream energy aloft phasing in."
+  },
+  {
+   "product": "WPC Heavy Snow & Icing Discussion",
+   "pil": "QPFHSD",
+   "issued_est": "252 AM EST Fri Dec 4 2026",
+   "issued_iso": "2026-12-04T07:52Z",
+   "text": "The EC EFI footprint for snowfall is also consistent in highlighting southeast WY across much of the CO Front Range and CO High Plains with values of 0."
+  }
+ ],
+ "verification": null
+}

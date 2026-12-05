@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T21Z",
+ "updated": "2026-12-05T04Z",
  "storms": [
+  {
+   "id": "2026-12-07-northeast",
+   "name": "Northeast snowstorm, Dec 7, 2026",
+   "status": "live",
+   "target": "2026-12-07T12Z",
+   "region": "Northeast",
+   "bouts": []
+  },
   {
    "id": "2026-12-05-west",
    "name": "West snowstorm, Dec 5, 2026",
