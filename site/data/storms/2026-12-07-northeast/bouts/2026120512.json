@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 12z Sat Dec 5",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Sat Dec 5: 985 mb, 475 km northwest of Burlington."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Sat Dec 5. 48 hours until 12z Mon Dec 7. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-05T12Z",
+   "cap": "12z Sat Dec 5 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "I've got it: 986 mb, 460 km northwest of Burlington. Deepest 977 mb.",
+   "screen": "rt:2026-12-05T12Z:gfs",
+   "cap": "12z Sat Dec 5 \u00b7 GFS highlighted",
+   "note": "GFS 12z Sat Dec 5: 986 mb at 12z Mon Dec 7, 27 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Right here: 984 mb, 495 km northwest of Burlington. Deepest 979 mb.",
+   "screen": "rt:2026-12-05T12Z:ifs",
+   "cap": "12z Sat Dec 5 \u00b7 IFS highlighted",
+   "note": "IFS 12z Sat Dec 5: 984 mb at 12z Mon Dec 7, 84 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 986 mb, 530 km north of Burlington. Deepest 981 mb.",
+   "screen": "rt:2026-12-05T12Z:aifs",
+   "cap": "12z Sat Dec 5 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Sat Dec 5: 986 mb at 12z Mon Dec 7, 109 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Put it on the board: 985 mb, 440 km northwest of Burlington. Deepest 984 mb.",
+   "screen": "rt:2026-12-05T12Z:rrfs",
+   "cap": "12z Sat Dec 5 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Sat Dec 5: 985 mb at 12z Mon Dec 7, 54 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note the AIFS is the farthest from consensus: 109 km.",
+   "screen": "err:aifs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:gfs",
+   "cap": "Every GFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "gus",
+   "text": "Fine. I moved 161 km northwest since 00z Sat Dec 5. Adjustments are a sign of intelligence.",
+   "note": "GFS position change since 00z Sat Dec 5: 161 km."
+  },
+  {
+   "who": "eccy",
+   "text": "Moved 161 km and calls it intelligence."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 1 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Caribou.",
+   "screen": "snowr:gfs|2026-12-05T12Z:KCAR",
+   "cap": "GFS 12z Sat Dec 5 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "1.6 inches of snow for Caribou. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "0.1 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-05T12Z:KCAR",
+   "cap": "RRFS 12z Sat Dec 5 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-05T12Z,ifs|2026-12-05T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 513.6 dam. Yours, 518.0. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"After continued spread in the 12Z runs (the ECMWF on the southern side of the envelope), the recent 00Z models have converged better on the track and timing of the surface low moving across the Ohio Valley and Northeast Sunday into Monday, due to better agreement with northern stream energy aloft phasing in.\"",
+   "screen": "quote:0",
+   "cap": "WPC Extended Forecast Discussion \u00b7 240 AM EST Wed Dec 2 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 240 AM EST Wed Dec 2 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "I'll take that as a compliment."
+  },
+  {
+   "who": "eccy",
+   "text": "That is a statement about the guidance, Gus, not a fan letter."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Sat Dec 5: consensus has 985 mb, 475 km northwest of Burlington. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-05T12Z",
+   "cap": "12z Sat Dec 5 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026120512",
+ "init": "2026-12-05T12Z",
+ "mode": "template",
+ "written": "2026-12-06T01Z",
+ "storm": "2026-12-07-northeast"
+}
