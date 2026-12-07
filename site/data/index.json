@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01Z",
+ "updated": "2026-12-07T03Z",
  "storms": [
   {
    "id": "2026-12-07-northeast",
@@ -18,6 +18,12 @@
      "id": "2026120512",
      "title": "Cycle 12z Sat Dec 5",
      "init": "2026-12-05T12Z",
+     "mode": "template"
+    },
+    {
+     "id": "2026120612",
+     "title": "Cycle 12z Sun Dec 6",
+     "init": "2026-12-06T12Z",
      "mode": "template"
     }
    ]

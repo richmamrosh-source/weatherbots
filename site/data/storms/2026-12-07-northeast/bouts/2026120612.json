@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 12z Sun Dec 6",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Sun Dec 6: 982 mb, 565 km northwest of Burlington."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Sun Dec 6. 24 hours until 12z Mon Dec 7. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-06T12Z",
+   "cap": "12z Sun Dec 6 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Right here: 981 mb, 575 km northwest of Burlington. Deepest 978 mb.",
+   "screen": "rt:2026-12-06T12Z:gfs",
+   "cap": "12z Sun Dec 6 \u00b7 GFS highlighted",
+   "note": "GFS 12z Sun Dec 6: 981 mb at 12z Mon Dec 7, 34 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Put it on the board: 982 mb, 600 km northwest of Burlington. Deepest 981 mb.",
+   "screen": "rt:2026-12-06T12Z:ifs",
+   "cap": "12z Sun Dec 6 \u00b7 IFS highlighted",
+   "note": "IFS 12z Sun Dec 6: 982 mb at 12z Mon Dec 7, 47 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 984 mb, 530 km northwest of Burlington. Deepest 982 mb.",
+   "screen": "rt:2026-12-06T12Z:aifs",
+   "cap": "12z Sun Dec 6 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Sun Dec 6: 984 mb at 12z Mon Dec 7, 45 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "I've got it: 980 mb, 555 km northwest of Burlington. Deepest 980 mb.",
+   "screen": "rt:2026-12-06T12Z:rrfs",
+   "cap": "12z Sun Dec 6 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Sun Dec 6: 980 mb at 12z Mon Dec 7, 27 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Eccy is the farthest from consensus: 47 km.",
+   "screen": "err:ifs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:ifs",
+   "cap": "Every IFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "eccy",
+   "text": "Fine. I moved 142 km north since 12z Sat Dec 5. Adjustments are a sign of intelligence.",
+   "note": "IFS position change since 12z Sat Dec 5: 142 km."
+  },
+  {
+   "who": "gus",
+   "text": "142 km in one cycle. Is the weathervane driving?"
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 2 mb deeper than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Caribou.",
+   "screen": "snowr:gfs|2026-12-06T12Z:KCAR",
+   "cap": "GFS 12z Sun Dec 6 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "0.9 inches of snow for Caribou. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "0.2 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-06T12Z:KCAR",
+   "cap": "RRFS 12z Sun Dec 6 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-06T12Z,ifs|2026-12-06T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 515.7 dam. Yours, 516.6. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"The EC EFI footprint for snowfall is also consistent in highlighting southeast WY across much of the CO Front Range and CO High Plains with values of 0.\"",
+   "screen": "quote:1",
+   "cap": "WPC Heavy Snow & Icing Discussion \u00b7 252 AM EST Fri Dec 4 2026",
+   "note": "Verbatim, WPC Heavy Snow & Icing Discussion, 252 AM EST Fri Dec 4 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "I'll take that as a compliment."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Sun Dec 6: consensus has 982 mb, 565 km northwest of Burlington. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-06T12Z",
+   "cap": "12z Sun Dec 6 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026120612",
+ "init": "2026-12-06T12Z",
+ "mode": "template",
+ "written": "2026-12-07T03Z",
+ "storm": "2026-12-07-northeast"
+}
