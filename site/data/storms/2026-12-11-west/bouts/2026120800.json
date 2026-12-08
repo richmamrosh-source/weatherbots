@@ -1,0 +1,123 @@
+{
+ "title": "Cycle 00z Tue Dec 8",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 00z Tue Dec 8: 992 mb, 560 km north of Spokane."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 00z Tue Dec 8. 72 hours until 00z Fri Dec 11. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-08T00Z",
+   "cap": "00z Tue Dec 8 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 993 mb, 490 km north of Spokane. Deepest 988 mb.",
+   "screen": "rt:2026-12-08T00Z:gfs",
+   "cap": "00z Tue Dec 8 \u00b7 GFS highlighted",
+   "note": "GFS 00z Tue Dec 8: 993 mb at 00z Fri Dec 11, 72 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 993 mb, 610 km north of Spokane. Deepest 990 mb.",
+   "screen": "rt:2026-12-08T00Z:aifs",
+   "cap": "00z Tue Dec 8 \u00b7 AIFS highlighted",
+   "note": "AIFS 00z Tue Dec 8: 993 mb at 00z Fri Dec 11, 55 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Right here: 991 mb, 580 km north of Spokane. Deepest 990 mb.",
+   "screen": "rt:2026-12-08T00Z:rrfs",
+   "cap": "00z Tue Dec 8 \u00b7 RRFS highlighted",
+   "note": "RRFS 00z Tue Dec 8: 991 mb at 00z Fri Dec 11, 50 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Gus is the farthest from consensus: 72 km.",
+   "screen": "err:gfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:gfs",
+   "cap": "Every GFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "gus",
+   "text": "Fine. I moved 380 km east since 12z Mon Dec 7. Adjustments are a sign of intelligence.",
+   "note": "GFS position change since 12z Mon Dec 7: 380 km."
+  },
+  {
+   "who": "eccy",
+   "text": "Moved 380 km and calls it intelligence."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 1 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Portland.",
+   "screen": "snowr:aifs|2026-12-08T00Z:KPDX",
+   "cap": "AIFS 00z Tue Dec 8 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "eccy",
+   "text": "0.1 inches of snow for Portland. Bring a shovel."
+  },
+  {
+   "who": "gus",
+   "text": "0.0 inches. Some of us don't panic.",
+   "screen": "snowr:gfs|2026-12-08T00Z:KPDX",
+   "cap": "GFS 00z Tue Dec 8 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-08T00Z,aifs|2026-12-08T00Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 527.6 dam. Yours, 528.4. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"The GFS was an outlier with a much closer and stronger low off the Northeast coast on Friday, but the 12z run today came in farther offshore (though still a bit faster than consensus).\"",
+   "screen": "quote:1",
+   "cap": "WPC Extended Forecast Discussion \u00b7 121 PM EST Mon Dec 7 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 121 PM EST Mon Dec 7 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "I'll take that as a compliment."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 00z Tue Dec 8: consensus has 992 mb, 560 km north of Spokane. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-08T00Z",
+   "cap": "00z Tue Dec 8 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026120800",
+ "init": "2026-12-08T00Z",
+ "mode": "template",
+ "written": "2026-12-08T07Z",
+ "storm": "2026-12-11-west"
+}
