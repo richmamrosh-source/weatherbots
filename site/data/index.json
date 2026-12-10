@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20Z",
+ "updated": "2026-12-10T10Z",
  "storms": [
   {
    "id": "2026-12-11-west",
@@ -25,7 +25,7 @@
   {
    "id": "2026-12-07-northeast",
    "name": "Northeast snowstorm, Dec 7, 2026",
-   "status": "live",
+   "status": "verified",
    "target": "2026-12-07T12Z",
    "region": "Northeast",
    "bouts": [
@@ -44,6 +44,12 @@
     {
      "id": "2026120612",
      "title": "Cycle 12z Sun Dec 6",
+     "init": "2026-12-06T12Z",
+     "mode": "template"
+    },
+    {
+     "id": "final",
+     "title": "Final: verification",
      "init": "2026-12-06T12Z",
      "mode": "template"
     }
