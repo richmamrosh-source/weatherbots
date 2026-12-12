@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 00z Sat Dec 12",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 00z Sat Dec 12: 1010 mb, 520 km north of Great Falls."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 00z Sat Dec 12. 48 hours until 00z Mon Dec 14. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-12T00Z",
+   "cap": "00z Sat Dec 12 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 1011 mb, 785 km north of Spokane. Deepest 1004 mb.",
+   "screen": "rt:2026-12-12T00Z:gfs",
+   "cap": "00z Sat Dec 12 \u00b7 GFS highlighted",
+   "note": "GFS 00z Sat Dec 12: 1011 mb at 00z Mon Dec 14, 418 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "I've got it: 1010 mb, 135 km northwest of Bismarck. Deepest 1010 mb.",
+   "screen": "rt:2026-12-12T00Z:ifs",
+   "cap": "00z Sat Dec 12 \u00b7 IFS highlighted",
+   "note": "IFS 00z Sat Dec 12: 1010 mb at 00z Mon Dec 14, 781 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 1011 mb, 645 km north of Great Falls. Deepest 1004 mb.",
+   "screen": "rt:2026-12-12T00Z:aifs",
+   "cap": "00z Sat Dec 12 \u00b7 AIFS highlighted",
+   "note": "AIFS 00z Sat Dec 12: 1011 mb at 00z Mon Dec 14, 193 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Right here: 1009 mb, 665 km north of Great Falls. Deepest 1007 mb.",
+   "screen": "rt:2026-12-12T00Z:rrfs",
+   "cap": "00z Sat Dec 12 \u00b7 RRFS highlighted",
+   "note": "RRFS 00z Sat Dec 12: 1009 mb at 00z Mon Dec 14, 160 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Eccy is the farthest from consensus: 781 km.",
+   "screen": "err:ifs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 1044 km northeast since 12z Fri Dec 11. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 12z Fri Dec 11: 1044 km."
+  },
+  {
+   "who": "eccy",
+   "text": "Moved 1044 km and calls it intelligence."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 1 mb deeper than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Boise.",
+   "screen": "snowr:aifs|2026-12-12T00Z:KBOI",
+   "cap": "AIFS 00z Sat Dec 12 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "eccy",
+   "text": "1.5 inches of snow for Boise. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "0.4 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-12T00Z:KBOI",
+   "cap": "RRFS 00z Sat Dec 12 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-12T00Z,ifs|2026-12-12T00Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 521.3 dam. Yours, 523.2. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Deeper is not the same as right."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"Upstream, mid-later next week upper troughing into the West with 18/00 UTC GFS runs have an outlier less amplified/more progressive solution than the ECMWF/Canadian.\"",
+   "screen": "quote:1",
+   "cap": "WPC Extended Forecast Discussion \u00b7 200 AM EST Thu Dec 10 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 200 AM EST Thu Dec 10 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "That is a statement about the guidance, Gus, not a fan letter."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 00z Sat Dec 12: consensus has 1010 mb, 520 km north of Great Falls. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-12T00Z",
+   "cap": "00z Sat Dec 12 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026121200",
+ "init": "2026-12-12T00Z",
+ "mode": "template",
+ "written": "2026-12-12T10Z",
+ "storm": "2026-12-14-west"
+}
