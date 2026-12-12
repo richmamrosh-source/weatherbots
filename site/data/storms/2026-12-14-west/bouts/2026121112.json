@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 12z Fri Dec 11",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Fri Dec 11: 1012 mb, 465 km north of Great Falls."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Fri Dec 11. 60 hours until 00z Mon Dec 14. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-11T12Z",
+   "cap": "12z Fri Dec 11 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 1008 mb, 545 km north of Great Falls. Deepest 1004 mb.",
+   "screen": "rt:2026-12-11T12Z:gfs",
+   "cap": "12z Fri Dec 11 \u00b7 GFS highlighted",
+   "note": "GFS 12z Fri Dec 11: 1008 mb at 00z Mon Dec 14, 335 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Put it on the board: 1013 mb, 680 km north of Great Falls. Deepest 1010 mb.",
+   "screen": "rt:2026-12-11T12Z:ifs",
+   "cap": "12z Fri Dec 11 \u00b7 IFS highlighted",
+   "note": "IFS 12z Fri Dec 11: 1013 mb at 00z Mon Dec 14, 259 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 1012 mb, 635 km north of Great Falls. Deepest 1004 mb.",
+   "screen": "rt:2026-12-11T12Z:aifs",
+   "cap": "12z Fri Dec 11 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Fri Dec 11: 1012 mb at 00z Mon Dec 14, 217 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Put it on the board: 1014 mb, 140 km southeast of Seattle. Deepest 1014 mb.",
+   "screen": "rt:2026-12-11T12Z:rrfs",
+   "cap": "12z Fri Dec 11 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Fri Dec 11: 1014 mb at 00z Mon Dec 14, 747 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Roffus is the farthest from consensus: 747 km.",
+   "screen": "err:rrfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 1169 km southwest since 00z Fri Dec 11. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 00z Fri Dec 11: 1169 km."
+  },
+  {
+   "who": "eccy",
+   "text": "1169 km. Some of us call that a wobble."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 1 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Spokane.",
+   "screen": "snowr:gfs|2026-12-11T12Z:KGEG",
+   "cap": "GFS 12z Fri Dec 11 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "1.5 inches of snow for Spokane. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "0.3 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-11T12Z:KGEG",
+   "cap": "RRFS 12z Fri Dec 11 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-11T12Z,ifs|2026-12-11T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 521.9 dam. Yours, 522.0. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "We'll see who closes it off first."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"Thd 06z GEFS diverges from the 06z AIGEFS and 00z ECENS regarding the shortwave now over the Plains on day 6.\"",
+   "screen": "quote:2",
+   "cap": "WPC Extended Forecast Discussion \u00b7 257 PM EST Thu Dec 10 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 257 PM EST Thu Dec 10 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Fri Dec 11: consensus has 1012 mb, 465 km north of Great Falls. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-11T12Z",
+   "cap": "12z Fri Dec 11 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026121112",
+ "init": "2026-12-11T12Z",
+ "mode": "template",
+ "written": "2026-12-12T02Z",
+ "storm": "2026-12-14-west"
+}
