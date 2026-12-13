@@ -1,0 +1,159 @@
+{
+ "title": "Final: verification",
+ "verdict": {
+  "title": "Decision",
+  "text": "Best by window: Day 5\u20137 (96\u2013156 h): IFS; Day 3\u20134 (60\u201384 h): IFS; Final 48 h (24\u201348 h): IFS."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 00z Thu Dec 10. 24 hours until 00z Fri Dec 11. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-10T00Z",
+   "cap": "00z Thu Dec 10 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "I've got it: 989 mb, 490 km north of Spokane. Deepest 986 mb.",
+   "screen": "rt:2026-12-10T00Z:gfs",
+   "cap": "00z Thu Dec 10 \u00b7 GFS highlighted",
+   "note": "GFS 00z Thu Dec 10: 989 mb at 00z Fri Dec 11, 98 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Right here: 988 mb, 585 km north of Spokane. Deepest 986 mb.",
+   "screen": "rt:2026-12-10T00Z:ifs",
+   "cap": "00z Thu Dec 10 \u00b7 IFS highlighted",
+   "note": "IFS 00z Thu Dec 10: 988 mb at 00z Fri Dec 11, 43 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 990 mb, 550 km north of Spokane. Deepest 987 mb.",
+   "screen": "rt:2026-12-10T00Z:aifs",
+   "cap": "00z Thu Dec 10 \u00b7 AIFS highlighted",
+   "note": "AIFS 00z Thu Dec 10: 990 mb at 00z Fri Dec 11, 59 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Right here: 989 mb, 610 km north of Spokane. Deepest 985 mb.",
+   "screen": "rt:2026-12-10T00Z:rrfs",
+   "cap": "00z Thu Dec 10 \u00b7 RRFS highlighted",
+   "note": "RRFS 00z Thu Dec 10: 989 mb at 00z Fri Dec 11, 104 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:ifs",
+   "cap": "Every IFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "eccy",
+   "text": "Fine. I moved 69 km northwest since 12z Wed Dec 9. Adjustments are a sign of intelligence.",
+   "note": "IFS position change since 12z Wed Dec 9: 69 km."
+  },
+  {
+   "who": "gus",
+   "text": "69 km. Some of us call that a wobble."
+  },
+  {
+   "who": "gus",
+   "text": "And I'm 3 mb deeper than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Salt Lake City.",
+   "screen": "snowr:rrfs|2026-12-10T00Z:KSLC",
+   "cap": "RRFS 00z Thu Dec 10 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "roffus",
+   "text": "0.5 inches of snow for Salt Lake City. Bring a shovel."
+  },
+  {
+   "who": "eccy",
+   "text": "0.0 inches. Some of us don't panic.",
+   "screen": "snowr:aifs|2026-12-10T00Z:KSLC",
+   "cap": "AIFS 00z Thu Dec 10 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-10T00Z,ifs|2026-12-10T00Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 527.8 dam. Yours, 527.9. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "We'll see who closes it off first."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"Upstream, mid-later next week upper troughing into the West with 18/00 UTC GFS runs have an outlier less amplified/more progressive solution than the ECMWF/Canadian.\"",
+   "screen": "quote:2",
+   "cap": "WPC Extended Forecast Discussion \u00b7 200 AM EST Thu Dec 10 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 200 AM EST Thu Dec 10 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "I'll take that as a compliment."
+  },
+  {
+   "who": "eccy",
+   "text": "That is a statement about the guidance, Gus, not a fan letter."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 00z Thu Dec 10: consensus has 989 mb, 555 km north of Spokane. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-10T00Z",
+   "cap": "00z Thu Dec 10 runs and consensus",
+   "round": "Standings"
+  },
+  {
+   "who": "ref",
+   "text": "Final round. The verification.",
+   "screen": "rverify",
+   "cap": "Real low track and observed snowfall",
+   "round": "Verification"
+  },
+  {
+   "who": "ref",
+   "text": "The real low: 988 mb, 535 km north of Spokane."
+  },
+  {
+   "who": "eccy",
+   "text": "Day 5\u20137 (96\u2013156 h): best track. 45 km average miss.",
+   "screen": "band:0",
+   "cap": "Scorecard \u00b7 Day 5\u20137 (96\u2013156 h)"
+  },
+  {
+   "who": "eccy",
+   "text": "Day 3\u20134 (60\u201384 h): best track. 25 km average miss.",
+   "screen": "band:1",
+   "cap": "Scorecard \u00b7 Day 3\u20134 (60\u201384 h)"
+  },
+  {
+   "who": "eccy",
+   "text": "Final 48 h (24\u201348 h): best track. 34 km average miss.",
+   "screen": "band:2",
+   "cap": "Scorecard \u00b7 Final 48 h (24\u201348 h)"
+  },
+  {
+   "who": "ref",
+   "text": "Judges' decision is on the board.",
+   "screen": "matrix",
+   "cap": "Every run, scored"
+  }
+ ],
+ "id": "final",
+ "init": "2026-12-10T00Z",
+ "mode": "template",
+ "written": "2026-12-13T08Z",
+ "storm": "2026-12-11-west"
+}

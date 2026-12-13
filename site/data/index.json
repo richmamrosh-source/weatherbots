@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00Z",
+ "updated": "2026-12-13T09Z",
  "storms": [
   {
    "id": "2026-12-14-west",
@@ -25,13 +25,19 @@
      "title": "Cycle 12z Sat Dec 12",
      "init": "2026-12-12T12Z",
      "mode": "template"
+    },
+    {
+     "id": "2026121300",
+     "title": "Cycle 00z Sun Dec 13",
+     "init": "2026-12-13T00Z",
+     "mode": "template"
     }
    ]
   },
   {
    "id": "2026-12-11-west",
    "name": "West snowstorm, Dec 11, 2026",
-   "status": "live",
+   "status": "verified",
    "target": "2026-12-11T00Z",
    "region": "West",
    "bouts": [
@@ -50,6 +56,12 @@
     {
      "id": "2026121000",
      "title": "Cycle 00z Thu Dec 10",
+     "init": "2026-12-10T00Z",
+     "mode": "template"
+    },
+    {
+     "id": "final",
+     "title": "Final: verification",
      "init": "2026-12-10T00Z",
      "mode": "template"
     }
