@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07Z",
+ "updated": "2026-12-15T15Z",
  "storms": [
   {
    "id": "2026-12-15-northern-plains",
@@ -7,7 +7,14 @@
    "status": "live",
    "target": "2026-12-15T12Z",
    "region": "Northern Plains",
-   "bouts": []
+   "bouts": [
+    {
+     "id": "2026121412",
+     "title": "Cycle 12z Mon Dec 14",
+     "init": "2026-12-14T12Z",
+     "mode": "template"
+    }
+   ]
   },
   {
    "id": "2026-12-14-west",
