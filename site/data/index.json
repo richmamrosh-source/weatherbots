@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05Z",
+ "updated": "2026-12-16T10Z",
  "storms": [
   {
    "id": "2026-12-18-west",
@@ -17,9 +17,9 @@
    "region": "Northeast",
    "bouts": [
     {
-     "id": "2026121512",
-     "title": "Cycle 12z Tue Dec 15",
-     "init": "2026-12-15T12Z",
+     "id": "2026121600",
+     "title": "Cycle 00z Wed Dec 16",
+     "init": "2026-12-16T00Z",
      "mode": "template"
     }
    ]

@@ -8,7 +8,7 @@
  "target": "2026-12-18T12Z",
  "window": {
   "start": "2026-12-18T00Z",
-  "end": "2026-12-19T00Z"
+  "end": "2026-12-19T12Z"
  },
  "bbox": [
   -126.74,
@@ -36,8 +36,18 @@
  ],
  "wpc": {
   "first_init": "2026-12-16T00Z",
-  "latest_init": "2026-12-16T00Z",
-  "history": []
+  "latest_init": "2026-12-16T12Z",
+  "history": [
+   {
+    "init": "2026-12-16T12Z",
+    "max_area_km2": 80264,
+    "max_prob": 100.0,
+    "peak": [
+     "2026-12-18T12Z",
+     "2026-12-19T12Z"
+    ]
+   }
+  ]
  },
  "cycles": {},
  "bouts": [],
@@ -76,6 +86,13 @@
    "issued_est": "1210 AM EST Tue Dec 15 2026",
    "issued_iso": "2026-12-15T05:10Z",
    "text": "There is some model uncertainty with timing and amplitude, as the trough moves into the the Southeast/Ohio Valley, as the GFS seems be the slower solution through the weekend."
+  },
+  {
+   "product": "WPC Extended Forecast Discussion",
+   "pil": "PMDEPD",
+   "issued_est": "121 AM EST Wed Dec 16 2026",
+   "issued_iso": "2026-12-16T06:21Z",
+   "text": "trough, but the GFS seems to lag behind over the Southeast compared to CMC, ECMWF, and AI guidance."
   }
  ],
  "verification": null
