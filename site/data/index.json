@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02Z",
+ "updated": "2026-12-17T15Z",
  "storms": [
   {
    "id": "2026-12-18-west",
@@ -7,7 +7,14 @@
    "status": "live",
    "target": "2026-12-18T12Z",
    "region": "West",
-   "bouts": []
+   "bouts": [
+    {
+     "id": "2026121600",
+     "title": "Cycle 00z Wed Dec 16",
+     "init": "2026-12-16T00Z",
+     "mode": "template"
+    }
+   ]
   },
   {
    "id": "2026-12-17-northeast",
@@ -27,13 +34,19 @@
   {
    "id": "2026-12-15-northern-plains",
    "name": "Northern Plains snowstorm, Dec 15, 2026",
-   "status": "live",
+   "status": "verified",
    "target": "2026-12-15T12Z",
    "region": "Northern Plains",
    "bouts": [
     {
      "id": "2026121412",
      "title": "Cycle 12z Mon Dec 14",
+     "init": "2026-12-14T12Z",
+     "mode": "template"
+    },
+    {
+     "id": "final",
+     "title": "Final: verification",
      "init": "2026-12-14T12Z",
      "mode": "template"
     }
