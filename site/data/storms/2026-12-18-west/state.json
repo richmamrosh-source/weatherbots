@@ -8,7 +8,7 @@
  "target": "2026-12-18T12Z",
  "window": {
   "start": "2026-12-18T00Z",
-  "end": "2026-12-20T12Z"
+  "end": "2026-12-21T00Z"
  },
  "bbox": [
   -126.74,
@@ -36,7 +36,7 @@
  ],
  "wpc": {
   "first_init": "2026-12-16T00Z",
-  "latest_init": "2026-12-17T12Z",
+  "latest_init": "2026-12-18T00Z",
   "history": [
    {
     "init": "2026-12-16T12Z",
@@ -72,6 +72,15 @@
     "peak": [
      "2026-12-19T00Z",
      "2026-12-20T00Z"
+    ]
+   },
+   {
+    "init": "2026-12-18T00Z",
+    "max_area_km2": 89626,
+    "max_prob": 100.0,
+    "peak": [
+     "2026-12-20T00Z",
+     "2026-12-21T00Z"
     ]
    }
   ]
@@ -4901,8 +4910,8 @@
     46.06,
     1011.9
    ],
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-12T12Z": {
    "runs": {
@@ -7263,8 +7272,8 @@
     53.07,
     998.2
    ],
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-13T00Z": {
    "runs": {
@@ -9625,13 +9634,13 @@
     51.5,
     1001.9
    ],
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-13T12Z": {
    "runs": {},
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-14T00Z": {
    "runs": {
@@ -14397,8 +14406,8 @@
     48.13,
     1009.2
    ],
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-14T12Z": {
    "runs": {
@@ -16759,8 +16768,8 @@
     44.46,
     1015.0
    ],
-   "processed": "2026-12-17T15Z",
-   "tries": 1
+   "processed": "2026-12-18T00Z",
+   "tries": 2
   },
   "2026-12-15T00Z": {
    "runs": {
@@ -19121,7 +19130,8 @@
     44.5,
     1015.2
    ],
-   "processed": "2026-12-17T15Z"
+   "processed": "2026-12-18T00Z",
+   "tries": 1
   },
   "2026-12-15T12Z": {
    "runs": {
@@ -21482,7 +21492,8 @@
     44.38,
     1013.9
    ],
-   "processed": "2026-12-17T15Z"
+   "processed": "2026-12-18T01Z",
+   "tries": 1
   },
   "2026-12-16T00Z": {
    "runs": {
@@ -28575,11 +28586,13 @@
     46.72,
     1011.1
    ],
-   "processed": "2026-12-17T15Z"
+   "processed": "2026-12-18T01Z",
+   "tries": 1
   },
   "2026-12-16T12Z": {
    "runs": {},
-   "processed": "2026-12-17T15Z"
+   "processed": "2026-12-18T01Z",
+   "tries": 1
   },
   "2026-12-17T00Z": {
    "runs": {
@@ -31007,6 +31020,13 @@
    "issued_est": "309 PM EST Wed Dec 16 2026",
    "issued_iso": "2026-12-16T20:09Z",
    "text": "This also means the 12Z GFS is weaker and thus more like consensus with a secondary surface low spinning up somewhere near the south-central Plains by Wednesday."
+  },
+  {
+   "product": "WPC Extended Forecast Discussion",
+   "pil": "PMDEPD",
+   "issued_est": "249 PM EST Thu Dec 17 2026",
+   "issued_iso": "2026-12-17T19:49Z",
+   "text": "For the 12Z runs, the ECMWF, GFS, and CMC are reasonably agreeable with each other and the ensemble means for the timing/placement of the surface low moving northeast into the Midwest by midweek and sweeping the strong cold front eastward."
   }
  ],
  "verification": null,
