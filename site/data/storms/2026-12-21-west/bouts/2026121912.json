@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 12z Sat Dec 19",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Sat Dec 19: 984 mb, 175 km southeast of Portland."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Sat Dec 19. 36 hours until 00z Mon Dec 21. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-19T12Z",
+   "cap": "12z Sat Dec 19 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 984 mb, 240 km south of Portland. Deepest 983 mb.",
+   "screen": "rt:2026-12-19T12Z:gfs",
+   "cap": "12z Sat Dec 19 \u00b7 GFS highlighted",
+   "note": "GFS 12z Sat Dec 19: 984 mb at 00z Mon Dec 21, 120 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Right here: 982 mb, 150 km southwest of Portland. Deepest 982 mb.",
+   "screen": "rt:2026-12-19T12Z:ifs",
+   "cap": "12z Sat Dec 19 \u00b7 IFS highlighted",
+   "note": "IFS 12z Sat Dec 19: 982 mb at 00z Mon Dec 21, 183 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 986 mb, 235 km southeast of Portland. Deepest 984 mb.",
+   "screen": "rt:2026-12-19T12Z:aifs",
+   "cap": "12z Sat Dec 19 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Sat Dec 19: 986 mb at 00z Mon Dec 21, 120 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Put it on the board: 985 mb, 265 km southeast of Portland. Deepest 980 mb.",
+   "screen": "rt:2026-12-19T12Z:rrfs",
+   "cap": "12z Sat Dec 19 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Sat Dec 19: 985 mb at 00z Mon Dec 21, 148 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Eccy is the farthest from consensus: 183 km.",
+   "screen": "err:ifs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:aifs",
+   "cap": "Every AIFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "eccy",
+   "text": "Fine. I moved 443 km northeast since 00z Sat Dec 19. Adjustments are a sign of intelligence.",
+   "note": "AIFS position change since 00z Sat Dec 19: 443 km."
+  },
+  {
+   "who": "gus",
+   "text": "443 km. Some of us call that a wobble."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 2 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Billings.",
+   "screen": "snowr:gfs|2026-12-19T12Z:KBIL",
+   "cap": "GFS 12z Sat Dec 19 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "3.1 inches of snow for Billings. Bring a shovel."
+  },
+  {
+   "who": "eccy",
+   "text": "0.8 inches. Some of us don't panic.",
+   "screen": "snowr:ifs|2026-12-19T12Z:KBIL",
+   "cap": "IFS 12z Sat Dec 19 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-19T12Z,ifs|2026-12-19T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "eccy",
+   "text": "My closed low bottoms at 519.0 dam. Yours, 519.2. Deeper trough, stronger storm."
+  },
+  {
+   "who": "gus",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"For the 12Z runs, the ECMWF, GFS, and CMC are reasonably agreeable with each other and the ensemble means for the timing/placement of the surface low moving northeast into the Midwest by midweek and sweeping the strong cold front eastward.\"",
+   "screen": "quote:7",
+   "cap": "WPC Extended Forecast Discussion \u00b7 249 PM EST Thu Dec 17 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 249 PM EST Thu Dec 17 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "That is a statement about the guidance, Gus, not a fan letter."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Sat Dec 19: consensus has 984 mb, 175 km southeast of Portland. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-19T12Z",
+   "cap": "12z Sat Dec 19 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026121912",
+ "init": "2026-12-19T12Z",
+ "mode": "template",
+ "written": "2026-12-19T23Z",
+ "storm": "2026-12-21-west"
+}
