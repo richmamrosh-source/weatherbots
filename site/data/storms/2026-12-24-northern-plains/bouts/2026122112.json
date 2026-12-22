@@ -1,0 +1,130 @@
+{
+ "title": "Cycle 12z Mon Dec 21",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Mon Dec 21: 978 mb, 255 km northeast of Marquette."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Mon Dec 21. 72 hours until 12z Thu Dec 24. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-21T12Z",
+   "cap": "12z Mon Dec 21 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Put it on the board: 977 mb, 370 km north of Marquette. Deepest 966 mb.",
+   "screen": "rt:2026-12-21T12Z:gfs",
+   "cap": "12z Mon Dec 21 \u00b7 GFS highlighted",
+   "note": "GFS 12z Mon Dec 21: 977 mb at 12z Thu Dec 24, 146 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "Put it on the board: 976 mb, 165 km north of Marquette. Deepest 963 mb.",
+   "screen": "rt:2026-12-21T12Z:ifs",
+   "cap": "12z Mon Dec 21 \u00b7 IFS highlighted",
+   "note": "IFS 12z Mon Dec 21: 976 mb at 12z Thu Dec 24, 111 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 979 mb, 275 km northeast of Marquette. Deepest 961 mb.",
+   "screen": "rt:2026-12-21T12Z:aifs",
+   "cap": "12z Mon Dec 21 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Mon Dec 21: 979 mb at 12z Thu Dec 24, 42 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Right here: 982 mb, 265 km northeast of Marquette. Deepest 972 mb.",
+   "screen": "rt:2026-12-21T12Z:rrfs",
+   "cap": "12z Mon Dec 21 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Mon Dec 21: 982 mb at 12z Thu Dec 24, 124 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Gus is the farthest from consensus: 146 km.",
+   "screen": "err:gfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 232 km southeast since 00z Mon Dec 21. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 00z Mon Dec 21: 232 km."
+  },
+  {
+   "who": "eccy",
+   "text": "232 km in one cycle. Is the weathervane driving?"
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 4 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Des Moines.",
+   "screen": "snowr:gfs|2026-12-21T12Z:KDSM",
+   "cap": "GFS 12z Mon Dec 21 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "19.2 inches of snow for Des Moines. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "3.9 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-21T12Z:KDSM",
+   "cap": "RRFS 12z Mon Dec 21 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-21T12Z,ifs|2026-12-21T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 511.7 dam. Yours, 516.3. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"By 00Z Wed, a 500mb trough with heights lower than the 1st climatological percentile in eastern NM (per EC-AIFS) will work in tandem with a second shortwave over the Northern Plains to foster a highly favorable synoptic-scale setup for strong upper-level diffluence over the Midwest.\"",
+   "screen": "quote:4",
+   "cap": "WPC Heavy Snow & Icing Discussion \u00b7 335 PM EST Mon Dec 21 2026",
+   "note": "Verbatim, WPC Heavy Snow & Icing Discussion, 335 PM EST Mon Dec 21 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Mon Dec 21: consensus has 978 mb, 255 km northeast of Marquette. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-21T12Z",
+   "cap": "12z Mon Dec 21 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026122112",
+ "init": "2026-12-21T12Z",
+ "mode": "template",
+ "written": "2026-12-22T02Z",
+ "storm": "2026-12-24-northern-plains"
+}
