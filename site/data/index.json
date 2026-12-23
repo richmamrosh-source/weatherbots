@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01Z",
+ "updated": "2026-12-23T16Z",
  "storms": [
   {
    "id": "2026-12-24-northern-plains",
@@ -24,6 +24,12 @@
      "id": "2026122212",
      "title": "Cycle 12z Tue Dec 22",
      "init": "2026-12-22T12Z",
+     "mode": "template"
+    },
+    {
+     "id": "2026122300",
+     "title": "Cycle 00z Wed Dec 23",
+     "init": "2026-12-23T00Z",
      "mode": "template"
     }
    ]
