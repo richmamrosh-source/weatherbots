@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16Z",
+ "updated": "2026-12-26T00Z",
  "storms": [
   {
    "id": "2026-12-27-west",
@@ -12,6 +12,12 @@
      "id": "2026122500",
      "title": "Cycle 00z Fri Dec 25",
      "init": "2026-12-25T00Z",
+     "mode": "template"
+    },
+    {
+     "id": "2026122512",
+     "title": "Cycle 12z Fri Dec 25",
+     "init": "2026-12-25T12Z",
      "mode": "template"
     }
    ]
