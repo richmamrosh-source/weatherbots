@@ -8,7 +8,7 @@
  "target": "2026-12-30T12Z",
  "window": {
   "start": "2026-12-30T00Z",
-  "end": "2026-12-31T00Z"
+  "end": "2027-01-01T00Z"
  },
  "bbox": [
   -125.92,
@@ -36,8 +36,18 @@
  ],
  "wpc": {
   "first_init": "2026-12-28T00Z",
-  "latest_init": "2026-12-28T00Z",
-  "history": []
+  "latest_init": "2026-12-29T00Z",
+  "history": [
+   {
+    "init": "2026-12-29T00Z",
+    "max_area_km2": 114361,
+    "max_prob": 100.0,
+    "peak": [
+     "2026-12-30T12Z",
+     "2026-12-31T12Z"
+    ]
+   }
+  ]
  },
  "cycles": {},
  "bouts": [],
@@ -69,6 +79,13 @@
    "issued_est": "211 PM EST Fri Dec 25 2026",
    "issued_iso": "2026-12-25T19:11Z",
    "text": "The ECMWF AIFS has led the way on the Northeast system, with the other models now coming into better agreement."
+  },
+  {
+   "product": "WPC Extended Forecast Discussion",
+   "pil": "PMDEPD",
+   "issued_est": "300 AM EST Mon Dec 28 2026",
+   "issued_iso": "2026-12-28T08:00Z",
+   "text": "The non-deterministic GFS suite and Canadian are favored as the closed low quickly darts through the Four Corners and into the Central/Southern Plains by early next week."
   }
  ],
  "verification": null
