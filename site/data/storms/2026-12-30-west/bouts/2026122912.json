@@ -1,0 +1,123 @@
+{
+ "title": "Cycle 12z Tue Dec 29",
+ "verdict": {
+  "title": "No decision yet",
+  "text": "Consensus after 12z Tue Dec 29: 977 mb, 510 km west of Portland."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 12z Tue Dec 29. 24 hours until 12z Wed Dec 30. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-29T12Z",
+   "cap": "12z Tue Dec 29 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "Right here: 975 mb, 550 km west of Portland. Deepest 974 mb.",
+   "screen": "rt:2026-12-29T12Z:gfs",
+   "cap": "12z Tue Dec 29 \u00b7 GFS highlighted",
+   "note": "GFS 12z Tue Dec 29: 975 mb at 12z Wed Dec 30, 54 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 979 mb, 615 km west of Portland. Deepest 976 mb.",
+   "screen": "rt:2026-12-29T12Z:aifs",
+   "cap": "12z Tue Dec 29 \u00b7 AIFS highlighted",
+   "note": "AIFS 12z Tue Dec 29: 979 mb at 12z Wed Dec 30, 115 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Put it on the board: 976 mb, 365 km west of Portland. Deepest 974 mb.",
+   "screen": "rt:2026-12-29T12Z:rrfs",
+   "cap": "12z Tue Dec 29 \u00b7 RRFS highlighted",
+   "note": "RRFS 12z Tue Dec 29: 976 mb at 12z Wed Dec 30, 144 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "The judges note Roffus is the farthest from consensus: 144 km.",
+   "screen": "err:rrfs",
+   "cap": "Distance from consensus by cycle"
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:aifs",
+   "cap": "Every AIFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "eccy",
+   "text": "Fine. I moved 62 km southwest since 00z Tue Dec 29. Adjustments are a sign of intelligence.",
+   "note": "AIFS position change since 00z Tue Dec 29: 62 km."
+  },
+  {
+   "who": "gus",
+   "text": "Moved 62 km and calls it intelligence."
+  },
+  {
+   "who": "gus",
+   "text": "And I'm 3 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Reno.",
+   "screen": "snowr:rrfs|2026-12-29T12Z:KRNO",
+   "cap": "RRFS 12z Tue Dec 29 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "roffus",
+   "text": "18.5 inches of snow for Reno. Bring a shovel."
+  },
+  {
+   "who": "gus",
+   "text": "0.1 inches. Some of us don't panic.",
+   "screen": "snowr:gfs|2026-12-29T12Z:KRNO",
+   "cap": "GFS 12z Tue Dec 29 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-29T12Z,aifs|2026-12-29T12Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "gus",
+   "text": "My closed low bottoms at 512.7 dam. Yours, 513.4. Deeper trough, stronger storm."
+  },
+  {
+   "who": "eccy",
+   "text": "Hectopascals. And patience."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"The ECMWF AIFS has led the way on the Northeast system, with the other models now coming into better agreement.\"",
+   "screen": "quote:3",
+   "cap": "WPC Extended Forecast Discussion \u00b7 211 PM EST Fri Dec 25 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 211 PM EST Fri Dec 25 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "They noticed me. Good."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 12z Tue Dec 29: consensus has 977 mb, 510 km west of Portland. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-29T12Z",
+   "cap": "12z Tue Dec 29 runs and consensus",
+   "round": "Standings"
+  }
+ ],
+ "id": "2026122912",
+ "init": "2026-12-29T12Z",
+ "mode": "template",
+ "written": "2026-12-30T02Z",
+ "storm": "2026-12-30-west"
+}
