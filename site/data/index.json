@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T02Z",
+ "updated": "2027-01-01T03Z",
  "storms": [
+  {
+   "id": "2027-01-02-west",
+   "name": "West snowstorm, Jan 2, 2027",
+   "status": "live",
+   "target": "2027-01-02T00Z",
+   "region": "West",
+   "bouts": []
+  },
   {
    "id": "2026-12-30-west",
    "name": "West snowstorm, Dec 30, 2026",
@@ -25,7 +33,7 @@
   {
    "id": "2026-12-29-northeast",
    "name": "Northeast snowstorm, Dec 29, 2026",
-   "status": "live",
+   "status": "verified",
    "target": "2026-12-29T12Z",
    "region": "Northeast",
    "bouts": [
@@ -34,13 +42,19 @@
      "title": "Cycle 12z Mon Dec 28",
      "init": "2026-12-28T12Z",
      "mode": "template"
+    },
+    {
+     "id": "final",
+     "title": "Final: verification",
+     "init": "2026-12-28T12Z",
+     "mode": "template"
     }
    ]
   },
   {
    "id": "2026-12-29-great-lakes",
    "name": "Great Lakes snowstorm, Dec 29, 2026",
-   "status": "live",
+   "status": "verified",
    "target": "2026-12-29T00Z",
    "region": "Great Lakes",
    "bouts": [
@@ -65,6 +79,12 @@
     {
      "id": "2026122800",
      "title": "Cycle 00z Mon Dec 28",
+     "init": "2026-12-28T00Z",
+     "mode": "template"
+    },
+    {
+     "id": "final",
+     "title": "Final: verification",
      "init": "2026-12-28T00Z",
      "mode": "template"
     }

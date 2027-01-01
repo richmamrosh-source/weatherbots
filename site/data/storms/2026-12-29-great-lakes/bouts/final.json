@@ -1,0 +1,159 @@
+{
+ "title": "Final: verification",
+ "verdict": {
+  "title": "Decision",
+  "text": "Best by window: Day 5\u20137 (96\u2013156 h): AIFS; Day 3\u20134 (60\u201384 h): RRFS; Final 48 h (24\u201348 h): GFS."
+ },
+ "lines": [
+  {
+   "who": "ref",
+   "text": "Welcome back, weather geeks. Cycle 00z Mon Dec 28. 24 hours until 00z Tue Dec 29. Gentlemen, where is the low?",
+   "screen": "rt:2026-12-28T00Z",
+   "cap": "00z Mon Dec 28 runs \u00b7 low tracks",
+   "round": "Round 1 \u00b7 Where is the low?"
+  },
+  {
+   "who": "gus",
+   "text": "I've got it: 990 mb, 275 km southeast of Islip. Deepest 987 mb.",
+   "screen": "rt:2026-12-28T00Z:gfs",
+   "cap": "00z Mon Dec 28 \u00b7 GFS highlighted",
+   "note": "GFS 00z Mon Dec 28: 990 mb at 00z Tue Dec 29, 1332 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "I've got it: 988 mb, 230 km southeast of Islip. Deepest 987 mb.",
+   "screen": "rt:2026-12-28T00Z:ifs",
+   "cap": "00z Mon Dec 28 \u00b7 IFS highlighted",
+   "note": "IFS 00z Mon Dec 28: 988 mb at 00z Tue Dec 29, 1301 km from consensus."
+  },
+  {
+   "who": "eccy",
+   "text": "My little brother says: 991 mb, 155 km southeast of Islip. Deepest 990 mb.",
+   "screen": "rt:2026-12-28T00Z:aifs",
+   "cap": "00z Mon Dec 28 \u00b7 AIFS highlighted",
+   "note": "AIFS 00z Mon Dec 28: 991 mb at 00z Tue Dec 29, 1229 km from consensus."
+  },
+  {
+   "who": "roffus",
+   "text": "Put it on the board: 984 mb, 780 km northwest of Seattle. Deepest 971 mb.",
+   "screen": "rt:2026-12-28T00Z:rrfs",
+   "cap": "00z Mon Dec 28 \u00b7 RRFS highlighted",
+   "note": "RRFS 00z Mon Dec 28: 984 mb at 00z Tue Dec 29, 3438 km from consensus."
+  },
+  {
+   "who": "ref",
+   "text": "Round two. Who moved since last time?",
+   "screen": "trend:rrfs",
+   "cap": "Every RRFS run's low at target",
+   "round": "Round 2 \u00b7 Who moved?"
+  },
+  {
+   "who": "roffus",
+   "text": "Fine. I moved 4653 km northwest since 12z Sun Dec 27. Adjustments are a sign of intelligence.",
+   "note": "RRFS position change since 12z Sun Dec 27: 4653 km."
+  },
+  {
+   "who": "eccy",
+   "text": "Moved 4653 km and calls it intelligence."
+  },
+  {
+   "who": "eccy",
+   "text": "And I'm 2 mb weaker than my last run."
+  },
+  {
+   "who": "ref",
+   "text": "Round three. The snow. Biggest argument is over Burlington.",
+   "screen": "snowr:gfs|2026-12-28T00Z:KBTV",
+   "cap": "GFS 00z Mon Dec 28 \u00b7 snowfall by point",
+   "round": "Round 3 \u00b7 The snow"
+  },
+  {
+   "who": "gus",
+   "text": "4.8 inches of snow for Burlington. Bring a shovel."
+  },
+  {
+   "who": "roffus",
+   "text": "1.1 inches. Some of us don't panic.",
+   "screen": "snowr:rrfs|2026-12-28T00Z:KBTV",
+   "cap": "RRFS 00z Mon Dec 28 \u00b7 snowfall by point"
+  },
+  {
+   "who": "ref",
+   "text": "Round four. Upstairs. 500 millibars.",
+   "screen": "z5:gfs|2026-12-28T00Z,ifs|2026-12-28T00Z",
+   "cap": "500 mb at target",
+   "round": "Round 4 \u00b7 Upstairs"
+  },
+  {
+   "who": "eccy",
+   "text": "My closed low bottoms at 521.9 dam. Yours, 522.0. Deeper trough, stronger storm."
+  },
+  {
+   "who": "gus",
+   "text": "We'll see who closes it off first."
+  },
+  {
+   "who": "ref",
+   "text": "WPC weighs in: \"A general model blend consisting of the 12z Euro/ECAIFS/AiGFS/CMC were used on days 3 and 4, due in part because of their well clustered solutions with the East Coast low and Central U.\"",
+   "screen": "quote:2",
+   "cap": "WPC Extended Forecast Discussion \u00b7 132 AM EST Fri Dec 25 2026",
+   "note": "Verbatim, WPC Extended Forecast Discussion, 132 AM EST Fri Dec 25 2026.",
+   "round": "Round 5 \u00b7 What WPC said"
+  },
+  {
+   "who": "gus",
+   "text": "Read it again, slower."
+  },
+  {
+   "who": "eccy",
+   "text": "They are being polite to Gus."
+  },
+  {
+   "who": "ref",
+   "text": "Standings after 00z Mon Dec 28: consensus has 988 mb, 75 km southwest of Grand Rapids. Next cycle in 12 hours. Check the ensembles.",
+   "screen": "rt:2026-12-28T00Z",
+   "cap": "00z Mon Dec 28 runs and consensus",
+   "round": "Standings"
+  },
+  {
+   "who": "ref",
+   "text": "Final round. The verification.",
+   "screen": "rverify",
+   "cap": "Real low track and observed snowfall",
+   "round": "Verification"
+  },
+  {
+   "who": "ref",
+   "text": "The real low: 991 mb, 95 km north of Fargo."
+  },
+  {
+   "who": "eccy",
+   "text": "Day 5\u20137 (96\u2013156 h): best track. 2114 km average miss.",
+   "screen": "band:0",
+   "cap": "Scorecard \u00b7 Day 5\u20137 (96\u2013156 h)"
+  },
+  {
+   "who": "roffus",
+   "text": "Day 3\u20134 (60\u201384 h): best track. 2108 km average miss.",
+   "screen": "band:1",
+   "cap": "Scorecard \u00b7 Day 3\u20134 (60\u201384 h)"
+  },
+  {
+   "who": "gus",
+   "text": "Final 48 h (24\u201348 h): best track. 2199 km average miss.",
+   "screen": "band:2",
+   "cap": "Scorecard \u00b7 Final 48 h (24\u201348 h)"
+  },
+  {
+   "who": "ref",
+   "text": "Judges' decision is on the board.",
+   "screen": "matrix",
+   "cap": "Every run, scored"
+  }
+ ],
+ "id": "final",
+ "init": "2026-12-28T00Z",
+ "mode": "template",
+ "written": "2027-01-01T01Z",
+ "storm": "2026-12-29-great-lakes"
+}
